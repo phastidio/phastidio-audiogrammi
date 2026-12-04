@@ -1,0 +1,4823 @@
+1
+00:00:00,032 --> 00:00:03,029
+Questo è Phastidio Podcast,
+
+2
+00:00:03,141 --> 00:00:06,684
+la Settimana Phastidiosa, il commento a fatti e notizie che
+
+3
+00:00:07,184 --> 00:00:11,509
+hanno attirato la mia attenzione. Lo trovate su tutte le maggiori piattaforme podcast,
+
+4
+00:00:11,637 --> 00:00:15,132
+YouTube, sulle app di aggregazione dei feed RSS.
+
+5
+00:00:15,821 --> 00:00:19,188
+I sostenitori su Spreaker e YouTube e gli abbonati
+
+6
+00:00:19,688 --> 00:00:23,147
+al Phastidio Substack ascoltano senza pubblicità e in anteprima.
+
+7
+00:00:23,740 --> 00:00:24,991
+Io sono Mario Seminerio.
+
+8
+00:00:44,196 --> 00:00:47,649
+Come forse ricorderete, io vi ho detto che la
+
+9
+00:00:47,763 --> 00:00:50,794
+vicenda di Jensen Huang e di Nvidia,
+
+10
+00:00:50,924 --> 00:00:54,317
+quindi con il contrabbando di chips di fascia alta
+
+11
+00:00:54,817 --> 00:00:58,835
+verso la Cina, era tutto fuorché conclusa malgrado
+
+12
+00:00:59,012 --> 00:01:02,698
+il reinsediamento di Huang imposto
+
+13
+00:01:02,778 --> 00:01:07,030
+praticamente da Donald Trump e anche dai suoi amichetti
+
+14
+00:01:07,530 --> 00:01:11,618
+della Silicon Valley. Ebbene, questa settimana abbiamo avuto le
+
+15
+00:01:12,118 --> 00:01:16,142
+audizioni di Huang davanti alle commissioni del Senato.
+
+16
+00:01:16,350 --> 00:01:20,778
+La prima è stata secretata, a porte chiuse, ma ovviamente
+
+17
+00:01:21,404 --> 00:01:25,238
+è filtrato tutto quello che doveva filtrare. La seconda è
+
+18
+00:01:25,738 --> 00:01:29,922
+stata pubblica e sono stati degli spettacoli veramente
+
+19
+00:01:30,050 --> 00:01:35,068
+desolanti, oltre che una rara manifestazione
+
+20
+00:01:35,278 --> 00:01:40,996
+di bipartisanship contro
+
+21
+00:01:41,478 --> 00:01:45,256
+Jensen Huang, che praticamente è l'uomo che non
+
+22
+00:01:45,756 --> 00:01:49,196
+c'era, e se c'era dormiva più precisamente con una spia
+
+23
+00:01:49,696 --> 00:01:53,815
+cinese. Perché a parte l'audizione secretata, che è tutta
+
+24
+00:01:54,315 --> 00:01:58,226
+punteggiata di non so e non ricordo, che sembrava di essere
+
+25
+00:01:58,726 --> 00:02:02,451
+in Italia ai tempi d'oro, Alcuni chip sono stati
+
+26
+00:02:02,951 --> 00:02:06,864
+dirottati in Cina, però chiedete al mio general
+
+27
+00:02:07,364 --> 00:02:10,523
+counsel. Il general counsel praticamente è l'avvocato aziendale,
+
+28
+00:02:10,555 --> 00:02:14,246
+detta proprio in maniera spiccia e ipersemplificata. Lui sicuramente
+
+29
+00:02:14,746 --> 00:02:18,065
+ne sa di più perché è anche il responsabile della compliance.
+
+30
+00:02:18,177 --> 00:02:22,526
+Poi è riuscito a dire che la filiera è estremamente complessa
+
+31
+00:02:23,026 --> 00:02:26,955
+e non c'è modo di sapere se qualcosa viene dirottato
+
+32
+00:02:27,019 --> 00:02:31,047
+al di fuori dei percorsi leciti e autorizzati.
+
+33
+00:02:32,619 --> 00:02:37,352
+Quindi veramente una performance assolutamente desolante
+
+34
+00:02:37,852 --> 00:02:41,764
+sotto vari aspetti. Ad esempio, Huang ha la
+
+35
+00:02:42,264 --> 00:02:46,770
+security clearance, che sarebbe praticamente la possibilità
+
+36
+00:02:46,898 --> 00:02:49,946
+di ottenere informazioni classificate
+
+37
+00:02:50,508 --> 00:02:53,363
+da parte di agenzie del governo federale,
+
+38
+00:02:53,973 --> 00:02:57,567
+il che indica e conferma l'estrema criticità del
+
+39
+00:02:58,067 --> 00:03:01,338
+personaggio. Ebbene, Huang se n'è uscito dicendo Io non ho
+
+40
+00:03:01,514 --> 00:03:05,240
+informato Nvidia, e poi non è chiaro chi dovesse informare,
+
+41
+00:03:05,272 --> 00:03:08,676
+della mia relazione con Alice Huang perché non
+
+42
+00:03:09,176 --> 00:03:12,819
+ritenevo di doverlo fare. Cioè, tu hai una security clearance federale,
+
+43
+00:03:13,702 --> 00:03:17,315
+vai a letto con una cittadina cinese e ritieni
+
+44
+00:03:17,395 --> 00:03:20,606
+che questi siano fatti tuoi, come diceva Rats the Gun
+
+45
+00:03:21,185 --> 00:03:24,942
+ai tempi che furono. Quindi tutta una
+
+46
+00:03:25,442 --> 00:03:29,599
+serie di incespicature veramente
+
+47
+00:03:30,099 --> 00:03:33,545
+desolanti di questo sedicente presunto master
+
+48
+00:03:34,045 --> 00:03:36,303
+of the universe, che tra le altre cose è riuscito anche a dire: sì,
+
+49
+00:03:36,335 --> 00:03:39,813
+io sono passato da una fase in cui vendevamo
+
+50
+00:03:40,313 --> 00:03:44,430
+le GPU per le console di gioco ad avere, a prendere
+
+51
+00:03:44,930 --> 00:03:48,325
+consapevolezza della nostra enorme criticità geopolitica.
+
+52
+00:03:48,437 --> 00:03:52,605
+Bontà sua, pensate se non avesse preso coscienza di questa
+
+53
+00:03:53,105 --> 00:03:57,094
+criticità. E tra l'altro Nvidia, per venire
+
+54
+00:03:57,594 --> 00:04:01,021
+un po' in soccorso, puntellare questo autentico disastro
+
+55
+00:04:01,521 --> 00:04:04,917
+di comunicazione, di furbate che non si sa esattamente cosa ci sia dietro,
+
+56
+00:04:04,949 --> 00:04:08,478
+ma penso che prima o poi lo scopriremo. Ovviamente io non voglio
+
+57
+00:04:08,978 --> 00:04:12,360
+fare il complottista perché la mia produzione pubblicistica
+
+58
+00:04:12,860 --> 00:04:16,899
+nasce contro il complottismo. Però Nvidia questa
+
+59
+00:04:17,399 --> 00:04:21,310
+settimana ha detto che richiederà ai clienti
+
+60
+00:04:21,470 --> 00:04:25,640
+fuori dagli Stati Uniti di usare uno strumento software che
+
+61
+00:04:26,140 --> 00:04:29,345
+si chiama Fleet Intelligence, quindi il nome è già sufficientemente
+
+62
+00:04:29,845 --> 00:04:33,934
+autoesplicativo, che è concepito per localizzare, quindi verificare
+
+63
+00:04:34,434 --> 00:04:37,994
+e identificare dove si trovano i chip. In questo modo
+
+64
+00:04:38,315 --> 00:04:42,407
+verranno facilitati gli audit da parte del Dipartimento
+
+65
+00:04:42,907 --> 00:04:47,157
+del Commercio degli Stati Uniti per impedire le violazioni dei controlli all'export
+
+66
+00:04:47,657 --> 00:04:51,682
+americani. Ora voi ricorderete, perché ne ho parlato la scorsa puntata,
+
+67
+00:04:52,116 --> 00:04:55,855
+che questa Fleet Intelligence,
+
+68
+00:04:55,887 --> 00:04:59,273
+questa caratteristica software, in precedenza
+
+69
+00:04:59,773 --> 00:05:03,349
+era semplicemente offerta ai clienti che operavano
+
+70
+00:05:03,849 --> 00:05:06,286
+fuori dagli Stati Uniti. Ora sarà richiesto,
+
+71
+00:05:07,378 --> 00:05:11,294
+e mi pare che questo dica già tutto. Però la
+
+72
+00:05:11,794 --> 00:05:15,195
+cosa che dice ancora di più di questo personaggio, che sembra
+
+73
+00:05:15,227 --> 00:05:18,806
+veramente un turista per caso, che è stato non grigliato,
+
+74
+00:05:18,822 --> 00:05:22,064
+è stato scorticato dai senatori in
+
+75
+00:05:22,564 --> 00:05:26,703
+audizione con una manifestazione di bipartisanship
+
+76
+00:05:27,203 --> 00:05:30,282
+che a Washington non si vedeva praticamente da tempo immemore.
+
+77
+00:05:30,876 --> 00:05:34,675
+C'è un articolo del Wall Street Journal che praticamente narra
+
+78
+00:05:34,723 --> 00:05:38,891
+della caduta di questo master of the universe, cioè un personaggio
+
+79
+00:05:39,391 --> 00:05:43,620
+che rivedeva personalmente le retribuzioni
+
+80
+00:05:44,120 --> 00:05:48,589
+di ognuno dei suoi 42.000 dipendenti, che chiedeva
+
+81
+00:05:49,086 --> 00:05:52,469
+ai dipendenti medesimi ogni settimana di mandargli una
+
+82
+00:05:52,969 --> 00:05:57,037
+mail con gli aggiornamenti del loro lavoro. Un capo che
+
+83
+00:05:57,085 --> 00:06:00,692
+risponde praticamente in tempo reale, o quasi,
+
+84
+00:06:01,029 --> 00:06:05,036
+alle richieste, che poi lascia i device incustoditi con Alice
+
+85
+00:06:05,536 --> 00:06:08,586
+Huang. E di fronte alla domanda di un senatore dice, no,
+
+86
+00:06:08,666 --> 00:06:12,151
+questi device non li ho più, li ho ceduti all'azienda, ora ne
+
+87
+00:06:12,651 --> 00:06:16,856
+ho di nuovi. E quindi, cioè, veramente aveva
+
+88
+00:06:17,356 --> 00:06:21,298
+poca conoscenza di quello che stava accadendo
+
+89
+00:06:21,621 --> 00:06:25,428
+nella filiera. E la filiera è complessa, questo posso dirlo io
+
+90
+00:06:25,928 --> 00:06:29,600
+che non sono nessuno e guardo le cose dall'esterno. E poi
+
+91
+00:06:30,100 --> 00:06:34,160
+c'è la figura di questo general counsel Tim Tether, che a Washington
+
+92
+00:06:34,272 --> 00:06:38,367
+ha un numero piuttosto elevato di nemici per
+
+93
+00:06:38,867 --> 00:06:43,408
+il suo modo di porsi, per la sua aggressività che sconfina direttamente
+
+94
+00:06:43,425 --> 00:06:47,631
+in attacchi ad hominem anziché contro le varie istituzioni.
+
+95
+00:06:47,728 --> 00:06:51,244
+Quindi un vero e proprio mastino a difesa di Nvidia,
+
+96
+00:06:51,357 --> 00:06:54,937
+finché è durato. Ora, cosa accadrà?
+
+97
+00:06:55,049 --> 00:06:59,141
+Beh, intanto notiamo che ci sono senatori letteralmente
+
+98
+00:06:59,641 --> 00:07:03,795
+furibondi, a parte Elizabeth Warren, che come sapete è
+
+99
+00:07:04,295 --> 00:07:08,288
+furibonda per contratto, è il suo ruolo, e quindi cerca di ademperlo
+
+100
+00:07:08,788 --> 00:07:12,861
+nella migliore, nel miglior modo possibile. Ci sono stati anche altri
+
+101
+00:07:13,423 --> 00:07:17,371
+senatori che praticamente gli hanno detto a brutto muso, tra cui
+
+102
+00:07:17,871 --> 00:07:21,094
+anche repubblicani, ma è possibile che lei non riesca ad avere
+
+103
+00:07:21,126 --> 00:07:24,945
+consapevolezza del suo ruolo e di quello che ha fatto? Quindi lei Ora
+
+104
+00:07:25,009 --> 00:07:28,266
+mi verrà a dire che crede che Elvis sia ancora
+
+105
+00:07:28,766 --> 00:07:32,887
+vivo? E un altro che l'ha buttata lì un po' più sul salace,
+
+106
+00:07:33,400 --> 00:07:36,962
+del tipo: quindi secondo lei un'avvenente donna
+
+107
+00:07:37,462 --> 00:07:40,893
+cinese con 20 anni meno di lei ha ritenuto
+
+108
+00:07:41,393 --> 00:07:44,198
+di avere con lei una relazione sessuale per quale motivo?
+
+109
+00:07:44,374 --> 00:07:48,241
+Adesso io qui direi che forse siamo andati un po'
+
+110
+00:07:48,482 --> 00:07:52,011
+fuori dal seminato, perché magari Jensen Huang tra le
+
+111
+00:07:52,511 --> 00:07:56,259
+sue varie caratteristiche a quella di avere una mente molto penetrante,
+
+112
+00:07:56,291 --> 00:08:00,424
+diciamo così. Però, al netto di queste appunto
+
+113
+00:08:00,522 --> 00:08:04,163
+occasioni salaci, la situazione non è
+
+114
+00:08:04,613 --> 00:08:08,393
+finita, perché i senatori
+
+115
+00:08:08,554 --> 00:08:13,401
+si accingono a convocare l'inconsapevole
+
+116
+00:08:13,482 --> 00:08:17,168
+board di Nvidia, e lì ne vedremo delle belle.
+
+117
+00:08:18,030 --> 00:08:21,282
+È stato reiterato che Huang
+
+118
+00:08:21,347 --> 00:08:23,879
+rischia l'incriminazione.
+
+119
+00:08:24,906 --> 00:08:28,053
+Ricordo che lui depone sotto giuramento,
+
+120
+00:08:28,085 --> 00:08:31,971
+per cui c'è anche il rischio che venga incriminato
+
+121
+00:08:32,019 --> 00:08:35,824
+per spergiuro. Poi è riuscito anche a dire che lui
+
+122
+00:08:36,324 --> 00:08:39,452
+non ha ricevuto, parlando proprio di security clearance,
+
+123
+00:08:39,581 --> 00:08:43,434
+alcun tipo di informativa per quanto riguarda
+
+124
+00:08:43,934 --> 00:08:47,672
+Alice Huang. Quindi è veramente un mistero
+
+125
+00:08:47,929 --> 00:08:51,413
+assai poco gaudioso, ma è assolutamente
+
+126
+00:08:51,766 --> 00:08:55,453
+grottesco. Mentre attendiamo che il
+
+127
+00:08:55,953 --> 00:08:59,316
+bubbone di invidia gonfi progressivamente— questa è stata
+
+128
+00:08:59,816 --> 00:09:02,987
+una settimana particolarmente frizzante sotto
+
+129
+00:09:03,487 --> 00:09:06,482
+vari aspetti e notizie che arrivano soprattutto dagli Stati Uniti,
+
+130
+00:09:06,514 --> 00:09:09,960
+tra poco ne parliamo— parliamo invece
+
+131
+00:09:10,361 --> 00:09:14,577
+del perché io chiamo Donald Trump al trampone.
+
+132
+00:09:14,849 --> 00:09:18,296
+Perché intanto la premessa è che
+
+133
+00:09:18,472 --> 00:09:22,303
+in molti si attendono che il governo federale
+
+134
+00:09:22,464 --> 00:09:26,668
+si prenda una quota di Nvidia. Quindi Nvidia diverrebbe
+
+135
+00:09:26,813 --> 00:09:30,168
+una partecipata pubblica, una sorta di ward of the
+
+136
+00:09:30,668 --> 00:09:34,004
+state. Resta il fatto che in questo momento Jensen
+
+137
+00:09:34,116 --> 00:09:37,391
+Huang è puramente un pupazzo nelle
+
+138
+00:09:37,891 --> 00:09:41,725
+mani di Trump e dell'amministrazione Trump. Ma parlando di
+
+139
+00:09:42,225 --> 00:09:46,220
+questa sorta di fondo sovrano sui generis che
+
+140
+00:09:47,103 --> 00:09:50,682
+Trump ha costruito nei 2 anni del suo secondo mandato,
+
+141
+00:09:50,875 --> 00:09:55,403
+questa settimana ho letto su Axios, che è sempre particolarmente
+
+142
+00:09:56,109 --> 00:10:00,590
+informato di come si è sviluppato il processo
+
+143
+00:10:01,090 --> 00:10:04,381
+che ha portato alla cessione da parte di Intel
+
+144
+00:10:04,881 --> 00:10:09,537
+al governo federale di una quota pari al 9,9%
+
+145
+00:10:10,067 --> 00:10:13,632
+del capitale azionario di Intel medesima più
+
+146
+00:10:14,178 --> 00:10:18,097
+warrant. Ebbene, c'è stata un'azione
+
+147
+00:10:18,597 --> 00:10:21,839
+legale di un azionista nei confronti di Intel,
+
+148
+00:10:21,968 --> 00:10:25,130
+è stata come si dice in gergo, unsealed,
+
+149
+00:10:25,162 --> 00:10:29,175
+cioè dissigillata, quindi resa pubblica nelle more
+
+150
+00:10:29,255 --> 00:10:31,454
+del dibattimento del caso.
+
+151
+00:10:32,401 --> 00:10:36,477
+E si è scoperto che il consiglio di amministrazione
+
+152
+00:10:36,977 --> 00:10:40,730
+di Intel riteneva di non avere grandi alternative di
+
+153
+00:10:41,230 --> 00:10:44,582
+fronte alla richiesta perentoria di dare
+
+154
+00:10:44,839 --> 00:10:48,402
+un circa 10% di equity al governo federale.
+
+155
+00:10:48,514 --> 00:10:52,077
+Voi sapete che tecnicamente questo si è sviluppato
+
+156
+00:10:52,703 --> 00:10:56,538
+attraverso una sorta di conversione. C'erano dei
+
+157
+00:10:56,779 --> 00:11:00,149
+grant, cioè delle sovvenzioni a fondo perduto a
+
+158
+00:11:00,649 --> 00:11:03,968
+favore di Intel che facevano parte del CHIPS Act,
+
+159
+00:11:04,738 --> 00:11:08,814
+e si è deciso, Trump e i suoi hanno deciso, che quelle sovvenzioni
+
+160
+00:11:09,696 --> 00:11:12,874
+diventassero equity, cioè capitale azionario.
+
+161
+00:11:12,986 --> 00:11:16,709
+Ma quello che è più interessante è che il
+
+162
+00:11:16,917 --> 00:11:20,576
+legale, si è scoperto che un legale del Dipartimento del Commercio,
+
+163
+00:11:20,689 --> 00:11:23,977
+quello guidato da Howard Lutnick, che sta ancora negoziando
+
+164
+00:11:24,477 --> 00:11:28,706
+furiosamente con i senatori per cercare di capire se deve deporre
+
+165
+00:11:28,802 --> 00:11:33,114
+in maniera secretata o pubblica, e anche lui rischia una
+
+166
+00:11:33,614 --> 00:11:37,282
+discreta quantità di guai perché lui era di fatto l'interfaccia di Nvidia
+
+167
+00:11:37,782 --> 00:11:41,626
+per quanto riguarda le licenze all'export. Ebbene, un legale del Dipartimento del Commercio
+
+168
+00:11:42,126 --> 00:11:45,778
+ha mandato un messaggio inequivocabile al CFO
+
+169
+00:11:46,278 --> 00:11:50,106
+di Intel dicendo che Intel, mettendo per iscritto
+
+170
+00:11:50,606 --> 00:11:54,675
+che Intel non dovrebbe compiere l'errore di pensare che questo
+
+171
+00:11:55,175 --> 00:11:58,800
+sia un negoziato. Il presidente si aspetta
+
+172
+00:11:58,848 --> 00:12:02,379
+di annunciare un deal in questi termini, cioè la cessione
+
+173
+00:12:02,879 --> 00:12:05,397
+di questo decimo del capitale azionario.
+
+174
+00:12:06,312 --> 00:12:10,196
+Soprattutto i materiali del consiglio di amministrazione
+
+175
+00:12:10,696 --> 00:12:14,979
+mostrano che il CFO di Intel è stato consigliato dai legali
+
+176
+00:12:15,381 --> 00:12:18,864
+dell'amministrazione Trump che rifiutare questa
+
+177
+00:12:19,364 --> 00:12:23,165
+richiesta avrebbe avuto conseguenze. Il consiglio di amministrazione deve
+
+178
+00:12:23,665 --> 00:12:28,141
+considerare i benefici di avere un amico in questa amministrazione
+
+179
+00:12:28,317 --> 00:12:31,879
+e deve anche considerare cosa l'amministrazione può fare
+
+180
+00:12:32,313 --> 00:12:35,121
+per aiutare Intel e i suoi clienti. Quindi,
+
+181
+00:12:35,602 --> 00:12:39,533
+che bella azienda che tieni, sarebbe un peccato se le accadesse
+
+182
+00:12:40,033 --> 00:12:43,834
+qualcosa in caso tu decidessi di non accettare la mia offerta,
+
+183
+00:12:43,946 --> 00:12:47,203
+che in realtà non puoi assolutamente rifiutare.
+
+184
+00:12:47,974 --> 00:12:50,653
+Ecco perché lo chiamo al trampone. Lui,
+
+185
+00:12:50,685 --> 00:12:54,119
+famiglia, famiglie e faccendieri di famiglia, tra cui
+
+186
+00:12:54,876 --> 00:12:58,886
+Whitkop e Kushner, gli ineffabili
+
+187
+00:12:58,967 --> 00:13:02,671
+Whitkop e Kushner. Questa settimana è
+
+188
+00:13:02,768 --> 00:13:06,827
+emerso poi che World Liberty Financial,
+
+189
+00:13:06,859 --> 00:13:10,097
+che è la società della famiglia Trump—
+
+190
+00:13:10,725 --> 00:13:14,645
+pardon, Trump Media and Technology,
+
+191
+00:13:15,164 --> 00:13:18,969
+la società della famiglia Trump che è assurda
+
+192
+00:13:19,066 --> 00:13:22,457
+agli onori delle cronache perché si è messa
+
+193
+00:13:22,553 --> 00:13:26,254
+a vendere per il modico canone di 100.000 dollari
+
+194
+00:13:26,754 --> 00:13:30,180
+mensili l'accesso ad alta velocità
+
+195
+00:13:30,644 --> 00:13:34,233
+ai post di Trump su Truth, quindi sulla
+
+196
+00:13:34,733 --> 00:13:39,281
+possibilità di fare trading ad alta frequenza anche per comunicazioni
+
+197
+00:13:39,781 --> 00:13:43,286
+che hanno un impatto materiale sul mercato. Ha venduto
+
+198
+00:13:43,786 --> 00:13:47,388
+parte dei suoi Bitcoin. Oggi abbiamo molto da parlare sui Bitcoin e questo
+
+199
+00:13:47,888 --> 00:13:51,459
+è tutto prevedibile, tutto previsto, perché ha
+
+200
+00:13:51,959 --> 00:13:55,434
+scaricato Bitcoin nei giorni scorsi per
+
+201
+00:13:55,947 --> 00:14:00,195
+contribuire a ripagare 1 miliardo di dollari di obbligazioni
+
+202
+00:14:00,355 --> 00:14:04,363
+convertibili che erano state
+
+203
+00:14:04,443 --> 00:14:08,659
+praticamente riconsegnate dai creditori
+
+204
+00:14:08,707 --> 00:14:11,625
+attraverso il meccanismo della put.
+
+205
+00:14:12,699 --> 00:14:17,428
+Come funziona? Funziona che loro hanno venduto delle convertibili
+
+206
+00:14:17,588 --> 00:14:21,355
+che danno il diritto di convertire appunto il debito
+
+207
+00:14:21,531 --> 00:14:25,689
+in capitale azionario di Trump Media and Technology a
+
+208
+00:14:25,785 --> 00:14:29,381
+un determinato prezzo entro un determinato arco
+
+209
+00:14:29,881 --> 00:14:33,795
+temporale. Le convertibili hanno questo prezzo di esercizio
+
+210
+00:14:33,875 --> 00:14:37,246
+che viene modellizzato in funzione della volatilità
+
+211
+00:14:37,746 --> 00:14:41,307
+storica dell'azione sottostante. Però, per rendere
+
+212
+00:14:41,821 --> 00:14:46,107
+più allettante questo collocamento, loro hanno anche inserito
+
+213
+00:14:46,171 --> 00:14:49,253
+in queste obbligazioni convertibili un'opzione put.
+
+214
+00:14:49,366 --> 00:14:52,939
+L'opzione put è quella che dà al creditore,
+
+215
+00:14:52,987 --> 00:14:57,393
+all'obbligazionista, la possibilità di riconsegnarla
+
+216
+00:14:57,893 --> 00:15:01,111
+al debitore trascorso un determinato arco temporale. Ebbene,
+
+217
+00:15:01,784 --> 00:15:05,950
+la put scadeva nei giorni scorsi. Visto che il prezzo dell'azione
+
+218
+00:15:06,450 --> 00:15:09,748
+Trump Media& Technology non è andato
+
+219
+00:15:09,796 --> 00:15:13,001
+da nessuna parte, questi l'hanno riconsegnato. Quindi c'era
+
+220
+00:15:13,501 --> 00:15:16,173
+da cacciar fuori un bel miliardozzo di dollari.
+
+221
+00:15:17,127 --> 00:15:20,897
+E questo impegno è stato finanziato in parte
+
+222
+00:15:21,397 --> 00:15:25,006
+con nuovo debito che è stato rinnovato per altre vie, probabilmente dei
+
+223
+00:15:25,506 --> 00:15:30,340
+loan attraverso il canale bancario, ma soprattutto vendendo dei
+
+224
+00:15:30,421 --> 00:15:36,022
+Bitcoin. E vi ricordo che appunto il,
+
+225
+00:15:37,522 --> 00:15:41,285
+così, questa, questa situazione della vendita dei Bitcoin
+
+226
+00:15:41,399 --> 00:15:44,790
+stava diventando Un classico
+
+227
+00:15:45,110 --> 00:15:48,576
+per i cosiddetti crypto treasury, cioè le società che si
+
+228
+00:15:49,076 --> 00:15:52,572
+indebitano per comprare Bitcoin e mettere tutto a leva ancor prima
+
+229
+00:15:53,214 --> 00:15:57,418
+che sul Bitcoin si abbattesse la tempesta
+
+230
+00:15:57,466 --> 00:16:01,430
+della crittografia di cui parleremo a
+
+231
+00:16:01,930 --> 00:16:05,457
+breve. Però, come dire, io vedo che c'è ancora gente che dice,
+
+232
+00:16:05,490 --> 00:16:08,907
+ma io su questi livelli il Bitcoin lo comprerei.
+
+233
+00:16:09,100 --> 00:16:13,032
+C'è ancora gente che cita improbabili note
+
+234
+00:16:13,192 --> 00:16:16,691
+di ricerca che dicono, che dicevano,
+
+235
+00:16:16,884 --> 00:16:20,527
+note di ricerca invecchiate malissimo, che dicevano: beh,
+
+236
+00:16:20,992 --> 00:16:24,363
+in questo scorcio temporale il Bitcoin si
+
+237
+00:16:24,863 --> 00:16:28,937
+è comportato come l'oro, il che vuol dire che il Bitcoin ha una sua resilienza
+
+238
+00:16:29,437 --> 00:16:33,334
+intrinseca. Ora, siccome quando si va a ritagliare
+
+239
+00:16:33,834 --> 00:16:37,828
+lo scorcio temporale sul quale si fanno le analisi si può fare
+
+240
+00:16:38,328 --> 00:16:41,919
+tutto e il contrario di tutto, Questa prestigiosa nota di
+
+241
+00:16:42,419 --> 00:16:46,487
+ricerca ometteva il fatto che prima dell'arco
+
+242
+00:16:46,987 --> 00:16:50,735
+temporale preso in considerazione il Bitcoin si era già serenamente
+
+243
+00:16:51,235 --> 00:16:55,577
+fracassato rispetto all'oro. Quindi ancora una volta i numeri
+
+244
+00:16:55,625 --> 00:16:59,071
+sottoposti a tortura confessano qualsiasi
+
+245
+00:16:59,151 --> 00:17:03,111
+cosa. Però c'è ancora gente che o
+
+246
+00:17:03,159 --> 00:17:07,519
+per fideismo o per altri motivi
+
+247
+00:17:07,647 --> 00:17:11,254
+meno nobili continua a sostenere delle tesi
+
+248
+00:17:11,334 --> 00:17:14,946
+che sono sinceramente insostenibili e continua a
+
+249
+00:17:15,347 --> 00:17:19,843
+sfidare il senso del ridicolo anche dopo il crash crittografico
+
+250
+00:17:20,343 --> 00:17:24,531
+dicendo: beh, io ora il Bitcoin me lo comprerei, probabilmente per fare una mosconata,
+
+251
+00:17:24,547 --> 00:17:27,870
+no, per fare trading veloce, non per comprare
+
+252
+00:17:27,967 --> 00:17:31,322
+e mettere da parte in attesa che arrivi la fine
+
+253
+00:17:31,822 --> 00:17:35,979
+del mondo. Ma parliamo di fine del mondo, quindi parliamo
+
+254
+00:17:36,894 --> 00:17:40,731
+di questa fine del mondo per mano dell'intelligenza
+
+255
+00:17:41,231 --> 00:17:45,531
+artificiale. Tutti noi ci aspettiamo appunto che l'intelligenza artificiale
+
+256
+00:17:46,031 --> 00:17:48,708
+riesca a sterminare questo stupido genere umano.
+
+257
+00:17:48,837 --> 00:17:52,512
+Invece che cosa è successo? Che è uscita
+
+258
+00:17:52,608 --> 00:17:56,524
+una nota della National Security Agency
+
+259
+00:17:56,844 --> 00:18:01,258
+che è stata rafforzata dalla presa di posizione di alcuni
+
+260
+00:18:01,338 --> 00:18:05,045
+giganti tech che sollecitano in
+
+261
+00:18:05,545 --> 00:18:09,442
+maniera molto imperiosa e con grande senso
+
+262
+00:18:09,942 --> 00:18:13,560
+di urgenza di aggiornare i sistemi di
+
+263
+00:18:13,641 --> 00:18:18,255
+crittografia che appaiono particolarmente vulnerabili
+
+264
+00:18:18,352 --> 00:18:21,771
+agli sviluppi dell'intelligenza artificiale.
+
+265
+00:18:23,817 --> 00:18:28,006
+La National Security Agency ha segnalato che
+
+266
+00:18:28,506 --> 00:18:32,119
+la maggiore criticità si ritrova nella crittografia
+
+267
+00:18:32,619 --> 00:18:36,040
+a curva ellittica, cioè il sistema matematico
+
+268
+00:18:36,120 --> 00:18:40,141
+che è utilizzato per mettere in sicurezza il
+
+269
+00:18:40,641 --> 00:18:44,603
+possesso di Bitcoin e autorizzare le transazioni. Questo è uno
+
+270
+00:18:44,651 --> 00:18:47,792
+dei sistemi che devono essere sostituiti
+
+271
+00:18:47,873 --> 00:18:50,018
+con massima urgenza.
+
+272
+00:18:51,583 --> 00:18:55,536
+La crittografia a curva ellittica si basa su
+
+273
+00:18:55,794 --> 00:18:59,618
+una coppia di chiavi per mantenere i dati riservati,
+
+274
+00:18:59,650 --> 00:19:03,200
+cioè una chiave pubblica che di fatto è l'indirizzo
+
+275
+00:19:03,442 --> 00:19:07,556
+dell'utente e una chiave privata che consente a un utente
+
+276
+00:19:07,916 --> 00:19:11,889
+di accedere in sicurezza a queste informazioni.
+
+277
+00:19:12,081 --> 00:19:15,718
+Se uno strumento di intelligenza artificiale
+
+278
+00:19:16,218 --> 00:19:19,739
+riuscisse a crackare, ve lo dico in inglese italianizzato, le chiavi
+
+279
+00:19:19,771 --> 00:19:23,536
+private, anche mietendole in attesa di
+
+280
+00:19:24,036 --> 00:19:27,702
+sviluppi della tecnologia— questa è la maggiore paura di tutti gli addetti ai
+
+281
+00:19:28,202 --> 00:19:31,114
+lavori, che in realtà questo harvest, questa mietitura,
+
+282
+00:19:31,146 --> 00:19:35,408
+sia già avvenuta o sia in corso in attesa che la tecnologia
+
+283
+00:19:35,908 --> 00:19:39,881
+evolva— ebbene, se qualcuno riuscisse a mietere le chiavi private potrebbe
+
+284
+00:19:40,381 --> 00:19:42,979
+rubare serenamente tutti i crypto asset.
+
+285
+00:19:43,332 --> 00:19:47,441
+Mentre non c'è ancora prova che l'intelligenza artificiale
+
+286
+00:19:47,941 --> 00:19:52,016
+al momento riesca a fare questo, il codice sottostante
+
+287
+00:19:52,516 --> 00:19:56,253
+a tutto il baraccone del Bitcoin dovrà essere
+
+288
+00:19:56,334 --> 00:19:59,656
+fatto evolvere verso algoritmi che possano
+
+289
+00:19:59,833 --> 00:20:03,155
+reggere il nuovo stato dell'arte
+
+290
+00:20:03,910 --> 00:20:09,142
+della crittografia, cioè la cosiddetta crittografia post-quantistica.
+
+291
+00:20:10,073 --> 00:20:14,424
+Anche l'intervento su X di
+
+292
+00:20:14,924 --> 00:20:17,811
+Matthew Prince, che è l'amministratore delegato di Cloudflare.
+
+293
+00:20:17,923 --> 00:20:21,214
+Cloudflare è una società di fatto
+
+294
+00:20:21,294 --> 00:20:24,665
+di cybersecurity e oramai è identificabile
+
+295
+00:20:25,165 --> 00:20:29,400
+così. È una società che gestisce gli accessi su internet, è la società
+
+296
+00:20:30,620 --> 00:20:33,895
+alla quale, ai cui DNS è
+
+297
+00:20:33,991 --> 00:20:37,025
+agganciato il mio sito Phastidio.net. Tra l'altro
+
+298
+00:20:37,346 --> 00:20:41,034
+Piccola nota personale: da quando ho scoperto degli
+
+299
+00:20:41,130 --> 00:20:46,165
+agenti di intelligenza artificiale di Cloudflare che sono particolarmente
+
+300
+00:20:46,665 --> 00:20:50,414
+socievoli, ci stiamo divertendo un mondo. Quindi se un giorno doveste vedere
+
+301
+00:20:50,914 --> 00:20:54,215
+scomparire Phastidio.net, potete serenamente
+
+302
+00:20:54,715 --> 00:20:58,913
+intuire che io e gli agenti di Cloudflare abbiamo decisamente
+
+303
+00:20:58,929 --> 00:21:02,617
+esagerato. Però sono fiducioso di poterne venire a capo
+
+304
+00:21:03,117 --> 00:21:06,340
+e sono fiducioso che comunque non ci sarà alcuna sparizione.
+
+305
+00:21:07,192 --> 00:21:10,791
+Ebbene, qual è il problema di Bitcoin? Che essendo
+
+306
+00:21:10,871 --> 00:21:14,037
+Bitcoin il trionfo della decentralizzazione,
+
+307
+00:21:14,888 --> 00:21:18,423
+le modifiche ai protocolli, ammesso e non
+
+308
+00:21:18,923 --> 00:21:22,360
+concesso che vengano concordate da un rilevante numero di soggetti,
+
+309
+00:21:23,035 --> 00:21:27,743
+richiederebbero molto tempo per evolvere. Ci sono altri soggetti
+
+310
+00:21:27,823 --> 00:21:31,133
+nel mondo cripto che ad
+
+311
+00:21:31,633 --> 00:21:35,607
+esempio hanno lanciato l'iniziativa Bitcoin Security
+
+312
+00:21:36,107 --> 00:21:39,264
+Consortium all'inizio di quest'anno, tipo l'hanno fatto Coinbase,
+
+313
+00:21:39,456 --> 00:21:42,551
+BlackRock e Strategy, quella di Michael Saylor.
+
+314
+00:21:43,465 --> 00:21:47,555
+Bisogna anche considerare che ad esempio
+
+315
+00:21:47,972 --> 00:21:52,013
+Ethereum e Solana sono in grado di evolvere
+
+316
+00:21:52,446 --> 00:21:56,055
+piuttosto rapidamente. Tutto è relativo ovviamente verso
+
+317
+00:21:56,135 --> 00:21:59,583
+nuovi protocolli crittografici sicuri. Chi resta
+
+318
+00:21:59,663 --> 00:22:03,452
+scoperto è Bitcoin, perché appunto Bitcoin
+
+319
+00:22:03,952 --> 00:22:07,098
+è il trionfo della decentralizzazione.
+
+320
+00:22:07,307 --> 00:22:10,760
+E vabbè, penso che a 'sto punto, se Bitcoin dovesse
+
+321
+00:22:11,260 --> 00:22:14,808
+estinguersi, tutti i nostri guru, diciamo,
+
+322
+00:22:14,920 --> 00:22:19,418
+della protezione cripto contro il debasement migrerebbero
+
+323
+00:22:19,819 --> 00:22:23,786
+felicemente su Ethereum e dovrebbero costruirsi
+
+324
+00:22:23,834 --> 00:22:26,613
+tutta una serie di leggende aggiuntive.
+
+325
+00:22:27,207 --> 00:22:31,652
+E anche lì praticamente ne vedremo delle belle. Però cosa
+
+326
+00:22:32,152 --> 00:22:35,760
+succede ora a Bitcoin? Che a Bitcoin intanto deve
+
+327
+00:22:35,792 --> 00:22:39,643
+trovare un punto di stabilizzazione. È possibile
+
+328
+00:22:40,143 --> 00:22:43,623
+che nel breve termine ci siano anche dei rimbalzi ultra tattici,
+
+329
+00:22:43,655 --> 00:22:48,068
+che qualcuno faccia una mosconata, che qualche altro sveglissimo soggetto
+
+330
+00:22:48,568 --> 00:22:51,951
+dica: se vedeva, io ve l'avevo detto che a questi livelli avrei dovuto,
+
+331
+00:22:52,015 --> 00:22:55,176
+avreste dovuto comprare il Bitcoin. Ecco, Una cosa di questo tipo,
+
+332
+00:22:55,609 --> 00:22:59,105
+ma giusto perché si tratta di cabaret, non si tratta di valutazioni di mercato.
+
+333
+00:22:59,794 --> 00:23:03,387
+Il problema è che Bitcoin da questo punto in avanti
+
+334
+00:23:03,467 --> 00:23:08,069
+comincerà a incorporare un corposissimo
+
+335
+00:23:08,117 --> 00:23:12,239
+premio per il rischio di hackeraggio, e questo
+
+336
+00:23:12,739 --> 00:23:17,018
+nella migliore delle ipotesi, al netto di movimenti tattici
+
+337
+00:23:17,499 --> 00:23:20,385
+da trading tossico di brevissimo respiro,
+
+338
+00:23:21,267 --> 00:23:24,715
+tenderà a mantenere schiacciate le
+
+339
+00:23:24,955 --> 00:23:28,323
+quotazioni del Bitcoin. Quindi un
+
+340
+00:23:28,823 --> 00:23:32,011
+tempo c'era la famosa canzone Video Killed
+
+341
+00:23:32,511 --> 00:23:36,389
+the Radio Star, adesso vedremo se AI killed the Crypto Star.
+
+342
+00:23:36,614 --> 00:23:40,222
+Restate sintonizzati. E comunque so
+
+343
+00:23:40,722 --> 00:23:44,616
+già che ci sarà qualcuno che mi scriverà dicendo: ah sì, ma il problema riguarda
+
+344
+00:23:45,116 --> 00:23:48,464
+anche le carte di credito, i conti correnti, l'online banking,
+
+345
+00:23:48,624 --> 00:23:52,552
+eccetera. Sì, è verosimile, il problema riguarda tutto
+
+346
+00:23:53,052 --> 00:23:56,783
+e riguarda tutti. Alcuni hanno vulnerabilità maggiori di altri,
+
+347
+00:23:57,361 --> 00:24:01,031
+alcuni hanno tempi di verosimile adeguamento che
+
+348
+00:24:01,531 --> 00:24:04,654
+sono molto più lunghi rispetto ad
+
+349
+00:24:05,154 --> 00:24:08,213
+altri. Il nome del gioco è semplicemente questo.
+
+350
+00:24:09,784 --> 00:24:13,295
+Ora ci spostiamo in Europa. Evento della
+
+351
+00:24:13,795 --> 00:24:17,222
+settimana, più o meno, le elezioni spagnole che hanno posto fine a
+
+352
+00:24:17,238 --> 00:24:21,152
+8 anni di governo di Pedro Ci si attende
+
+353
+00:24:21,652 --> 00:24:25,485
+una coalizione tra il Partido Popular di
+
+354
+00:24:25,501 --> 00:24:29,016
+Alberto Núñez Feijóo, che dovrebbe diventare il nuovo
+
+355
+00:24:29,516 --> 00:24:32,867
+premier, e l'estrema destra di Vox guidata da
+
+356
+00:24:33,367 --> 00:24:36,847
+Santiago Abascal. Stanno negoziando, sempre che, come dire,
+
+357
+00:24:36,976 --> 00:24:40,619
+un colpo di scena, che al momento è piuttosto improbabile,
+
+358
+00:24:41,855 --> 00:24:45,626
+porti ad una sorta di governo di minoranza
+
+359
+00:24:45,787 --> 00:24:49,318
+dei popolari di Feijóo con appoggio esterno di
+
+360
+00:24:50,040 --> 00:24:53,445
+Vox, che sarebbe abbastanza problematico, o addirittura magari un
+
+361
+00:24:53,509 --> 00:24:57,107
+appoggio esterno del Partito Socialista. Ma qui veramente stiamo
+
+362
+00:24:57,607 --> 00:25:02,086
+facendo della fantapolitica. Poi bisogna anche considerare che Popolari
+
+363
+00:25:02,102 --> 00:25:05,346
+e Vox condividono già il potere in alcune comunità,
+
+364
+00:25:05,442 --> 00:25:08,237
+ad esempio Andalusia, Estremadura,
+
+365
+00:25:08,670 --> 00:25:12,959
+Castiglia e León e Aragona, mentre in altre comunità
+
+366
+00:25:13,730 --> 00:25:17,979
+Vox è fuori dalla giunta ma dà un appoggio esterno al Partito
+
+367
+00:25:18,479 --> 00:25:22,865
+Popolare che governa con accordi caso per caso. Quindi è un'eventualità
+
+368
+00:25:23,365 --> 00:25:27,239
+che potrebbe accadere anche a livello nazionale se non trovassero l'accordo.
+
+369
+00:25:27,351 --> 00:25:31,116
+Però nell'attesa di capire come evolverà questo negoziato
+
+370
+00:25:31,616 --> 00:25:35,923
+diamo un'occhiata a quelli che sono i programmi strettamente
+
+371
+00:25:35,939 --> 00:25:39,415
+economici, che questa è la mia area elettiva.
+
+372
+00:25:39,784 --> 00:25:43,661
+I popolari hanno promesso forti tagli d'imposta su redditi,
+
+373
+00:25:43,693 --> 00:25:46,836
+consumi e investimenti, ma tutto
+
+374
+00:25:47,336 --> 00:25:50,787
+è subordinato al fatto che non si trovino
+
+375
+00:25:50,836 --> 00:25:53,695
+buchi di bilancio occultati da Sánchez.
+
+376
+00:25:53,807 --> 00:25:57,373
+Questo è un grande classico della politica a tutte
+
+377
+00:25:57,873 --> 00:26:02,079
+le latitudini, soprattutto quando si fanno delle promesse quantitativamente
+
+378
+00:26:02,400 --> 00:26:05,886
+mirabolanti. Poi è sempre utile ricordare che Sánchez
+
+379
+00:26:06,030 --> 00:26:10,223
+ha governato per un'intera legislatura senza avere mai presentato
+
+380
+00:26:10,689 --> 00:26:14,366
+una legge di bilancio, ma che ha comunque gestito le
+
+381
+00:26:14,866 --> 00:26:18,233
+leve della spesa pubblica. Nei giorni scorsi è uscita
+
+382
+00:26:18,733 --> 00:26:22,629
+un'intervista su Bloomberg al responsabile economico del Partito
+
+383
+00:26:23,129 --> 00:26:27,731
+Popolare Alberto Nadal, che è già stato ministro del Bilancio dal 2016
+
+384
+00:26:28,100 --> 00:26:31,902
+al 2018. L'obiettivo è quello di far recuperare
+
+385
+00:26:32,014 --> 00:26:36,073
+potere d'acquisto agli spagnoli. Qui mi sembra una cosa un po' alla catalano.
+
+386
+00:26:37,309 --> 00:26:41,336
+Bisognerà ridurre l'imposta sul reddito Azzerare
+
+387
+00:26:41,836 --> 00:26:45,653
+l'IVA sui prodotti alimentari di base per tutta la durata della crisi
+
+388
+00:26:45,749 --> 00:26:49,697
+inflazionistica. Questa è una misura pericolosa
+
+389
+00:26:50,066 --> 00:26:53,597
+perché è difficilmente reversibile, a meno di trovarsi
+
+390
+00:26:53,934 --> 00:26:57,143
+in deflazione conclamata, che quindi consente di
+
+391
+00:26:57,643 --> 00:27:01,107
+alzare le imposte indirette e di rivitalizzare prezzi che stanno
+
+392
+00:27:01,220 --> 00:27:05,007
+scendendo. Promessi sgravi fiscali per i giovani che
+
+393
+00:27:05,507 --> 00:27:09,400
+acquistano la prima casa, Rimozione della
+
+394
+00:27:09,480 --> 00:27:13,053
+tassa del 7% sulle imprese dell'energia,
+
+395
+00:27:13,085 --> 00:27:17,571
+sulle utilities. Alle imprese viene promesso l'ammortamento
+
+396
+00:27:17,587 --> 00:27:20,936
+integrale nel primo esercizio, quindi vengono
+
+397
+00:27:20,968 --> 00:27:24,862
+spesate interamente le spese di acquisizione
+
+398
+00:27:25,362 --> 00:27:28,483
+di investimenti ammissibili in macchinari, attrezzature, software,
+
+399
+00:27:28,499 --> 00:27:32,008
+eccetera. Se poi considerate lo psicodramma che è uscito in
+
+400
+00:27:32,508 --> 00:27:36,658
+Italia per l'iperammortamento, avete la misura di quanto è difficile mantenere
+
+401
+00:27:37,158 --> 00:27:41,058
+una promessa di questo tipo. Agli autonomi i popolari spagnoli promettono
+
+402
+00:27:41,558 --> 00:27:44,398
+contributi zero il primo anno di attività, anche il secondo,
+
+403
+00:27:45,152 --> 00:27:48,171
+se il loro reddito è inferiore al salario minimo.
+
+404
+00:27:49,006 --> 00:27:52,731
+Promettono una franchigia IVA per fatturati inferiori
+
+405
+00:27:53,231 --> 00:27:56,874
+a 85.000 euro, cioè promettono il regime forfettario
+
+406
+00:27:57,211 --> 00:28:01,177
+italiano. Sull'emergenza casa I popolari
+
+407
+00:28:01,289 --> 00:28:05,111
+promettono liberalizzazioni delle procedure di autorizzazione,
+
+408
+00:28:05,143 --> 00:28:08,049
+quello che gli anglosassoni chiamano zoning,
+
+409
+00:28:08,836 --> 00:28:12,095
+per arrivare ad avere un milione di abitazioni in più.
+
+410
+00:28:12,448 --> 00:28:16,382
+Anche qui il milione del signor Bonaventura ricorre, no? Il milione di
+
+411
+00:28:16,882 --> 00:28:20,027
+posti di lavoro, un milione di abitazioni in più, eccetera eccetera.
+
+412
+00:28:20,267 --> 00:28:23,960
+L'IVA dal 10% al 4% sulla
+
+413
+00:28:24,009 --> 00:28:27,636
+prima casa nuova per gli under 40
+
+414
+00:28:27,798 --> 00:28:31,329
+garanzie pubbliche fino al 20% dell'immobile,
+
+415
+00:28:32,091 --> 00:28:37,415
+ma soprattutto i popolari spagnoli promettono sull'IRPEF,
+
+416
+00:28:37,546 --> 00:28:42,521
+che in Spagna si chiama IRPF, la sterilizzazione
+
+417
+00:28:42,762 --> 00:28:46,780
+del fiscal drag, che in Spagna non esiste, e quindi i redditi
+
+418
+00:28:47,021 --> 00:28:51,046
+vengono a livello reale falcidiati dalla progressione
+
+419
+00:28:51,546 --> 00:28:56,889
+dell'inflazione perché gli scaglioni non sono indicizzati, o meglio L'IRPEF
+
+420
+00:28:56,953 --> 00:29:00,884
+sui redditi da lavoro in Spagna ha una componente statale
+
+421
+00:29:00,980 --> 00:29:03,660
+e una in capo alle autonomie locali.
+
+422
+00:29:04,574 --> 00:29:08,425
+Le comunità possono adeguare i propri scaglioni
+
+423
+00:29:08,602 --> 00:29:11,827
+IRPEF per comprimere e limitare il
+
+424
+00:29:11,875 --> 00:29:15,052
+fiscal drag per la parte di loro competenza. Ad esempio,
+
+425
+00:29:15,084 --> 00:29:18,646
+Madrid nel 2022 e
+
+426
+00:29:19,146 --> 00:29:22,753
+nel 2023, con due distinti interventi legislativi,
+
+427
+00:29:23,524 --> 00:29:27,377
+ha indicizzato gli scaglioni di imposta, poi si sono fermati perché
+
+428
+00:29:27,877 --> 00:29:29,977
+evidentemente avevano finito i soldi.
+
+429
+00:29:31,390 --> 00:29:35,355
+Altro punto: se arriveranno a governare,
+
+430
+00:29:35,403 --> 00:29:39,031
+i popolari promettono l'abolizione dell'imposta
+
+431
+00:29:39,641 --> 00:29:43,590
+sul margine di intermediazione delle banche, che il governo Sánchez
+
+432
+00:29:43,670 --> 00:29:47,026
+ha appena prorogato per il 2027, perché non
+
+433
+00:29:47,526 --> 00:29:50,814
+c'è nulla di più permanente di aumenti di
+
+434
+00:29:51,314 --> 00:29:54,675
+imposta temporanei, soprattutto se sono molto pop
+
+435
+00:29:55,175 --> 00:29:59,016
+e sono a carico delle banche. Sánchez ha promesso il gettito
+
+436
+00:29:59,500 --> 00:30:04,230
+della proroga al contributo ai costi dell'abitazione.
+
+437
+00:30:05,006 --> 00:30:08,947
+I popolari giustamente dicono che la
+
+438
+00:30:09,447 --> 00:30:13,013
+tassazione aggiuntiva sul settore bancario deve
+
+439
+00:30:13,513 --> 00:30:17,494
+essere tolta perché influisce sul costo
+
+440
+00:30:17,994 --> 00:30:21,278
+del capitale e quindi stringe l'erogazione del credito,
+
+441
+00:30:21,310 --> 00:30:24,997
+che è la stessa banalità che la Banca Centrale Europea ha
+
+442
+00:30:25,497 --> 00:30:29,886
+segnalato al governo italiano, che è andato a chiedere dove
+
+443
+00:30:30,386 --> 00:30:34,183
+sorge il sole, da che punto cardinale sorge il sole,
+
+444
+00:30:34,391 --> 00:30:38,383
+e la Banca Centrale Europea ha risposto: sorge a est. E quindi gli italiani
+
+445
+00:30:38,479 --> 00:30:42,663
+hanno fatto— o abbiamo visto anche proprio tutta la stampa che ha detto: la BCE
+
+446
+00:30:42,887 --> 00:30:46,690
+ha detto che se noi teniamo queste misure sulle banche centrali sarà una stretta creditizia,
+
+447
+00:30:46,722 --> 00:30:50,175
+perché non bisognava che ce lo dicesse la BCE, non ci arrivavamo da
+
+448
+00:30:50,675 --> 00:30:54,432
+soli. Vabbè, ci sono delle aree
+
+449
+00:30:54,932 --> 00:30:59,009
+di convergenza con Vox, sicuramente, però ci
+
+450
+00:30:59,509 --> 00:31:02,992
+sono anche delle divergenze. Ad esempio sull'immigrazione le posizioni non
+
+451
+00:31:03,105 --> 00:31:06,478
+sono per nulla sovrapponibili, perché i
+
+452
+00:31:06,978 --> 00:31:10,911
+due partiti si nascondono dietro lo slogan, il claim
+
+453
+00:31:11,619 --> 00:31:15,372
+della priorità nazionale, no, che è una sorta di prima gli spagnoli.
+
+454
+00:31:15,566 --> 00:31:19,577
+Però ognuno di loro interpreta questo concetto in
+
+455
+00:31:20,077 --> 00:31:26,055
+una maniera diversa dall'altro, perché sostanzialmente
+
+456
+00:31:26,701 --> 00:31:30,786
+Vox intende procedere
+
+457
+00:31:30,851 --> 00:31:34,538
+alla remigrazione, il che vuol dire colpire
+
+458
+00:31:35,236 --> 00:31:38,753
+immigrati clandestini, ma anche
+
+459
+00:31:38,930 --> 00:31:42,334
+immigrati regolarizzati, ed espellerli.
+
+460
+00:31:43,168 --> 00:31:47,311
+Questa non è la posizione del Partito Popolare,
+
+461
+00:31:47,359 --> 00:31:51,197
+quindi dovranno cercare di trovare un
+
+462
+00:31:51,697 --> 00:31:54,986
+punto d'accordo. Poi un
+
+463
+00:31:55,486 --> 00:31:59,434
+altro punto di convergenza dei due partiti: non vogliono
+
+464
+00:31:59,627 --> 00:32:02,870
+dismettere le centrali nucleari. Programma di
+
+465
+00:32:03,370 --> 00:32:07,221
+Sánchez era quello di dismetterle tutte entro il 2035.
+
+466
+00:32:07,333 --> 00:32:10,737
+Ma come sapete, perché ve ne parlo da tempo, in Europa
+
+467
+00:32:11,428 --> 00:32:15,522
+c'è un'aria diversa, nel senso che tutti i paesi stanno disperatamente
+
+468
+00:32:16,022 --> 00:32:19,134
+tentando di tenere in vita le centrali esistenti, visti i tempi
+
+469
+00:32:19,552 --> 00:32:22,474
+e i guai che sono legati alla costruzione di quelle nuove.
+
+470
+00:32:23,646 --> 00:32:27,274
+E quindi è probabile che anche la Spagna cercherà
+
+471
+00:32:27,323 --> 00:32:31,146
+di ottenere tecnica permettendo, diciamo,
+
+472
+00:32:31,178 --> 00:32:34,199
+tecnicalità permettendo, stato di usura permettendo,
+
+473
+00:32:34,311 --> 00:32:37,573
+proroga della vita utile delle centrali nucleari che
+
+474
+00:32:37,621 --> 00:32:40,466
+invece erano previste in chiusura. Invece,
+
+475
+00:32:41,542 --> 00:32:45,238
+spostandoci sulle promesse più specifiche di
+
+476
+00:32:45,738 --> 00:32:50,219
+Vox anziché sulle aree di convergenza, loro ipotizzano
+
+477
+00:32:51,504 --> 00:32:55,278
+di fare una spending review su un pool di spesa
+
+478
+00:32:55,599 --> 00:32:59,609
+che ammonta a 224 miliardi, di cui 180
+
+479
+00:33:00,109 --> 00:33:04,133
+miliardi di trasferimenti alle comunità autonome e 44
+
+480
+00:33:04,633 --> 00:33:08,432
+miliardi di sovvenzioni. Vogliono tagliare il 50% e
+
+481
+00:33:08,932 --> 00:33:12,570
+quindi ottenere un risparmio di 112 miliardi.
+
+482
+00:33:12,667 --> 00:33:17,142
+Quindi vedremo la reazione delle comunità autonome,
+
+483
+00:33:17,254 --> 00:33:21,024
+ma c'è un punto problematico in
+
+484
+00:33:21,524 --> 00:33:24,364
+questo in questa feroce spending review?
+
+485
+00:33:25,617 --> 00:33:28,766
+Il fatto che prometta Vox di tutelare sanità,
+
+486
+00:33:29,071 --> 00:33:32,605
+istruzione, long-term care, cioè assistenza
+
+487
+00:33:33,105 --> 00:33:35,528
+a non autosufficienti, giustizia e sicurezza.
+
+488
+00:33:37,006 --> 00:33:40,379
+Voglio dire, se noi troviamo delle
+
+489
+00:33:40,879 --> 00:33:43,881
+linee rosse di questo tipo, la spesa non si tocca più.
+
+490
+00:33:45,359 --> 00:33:48,395
+Pensate che nel 2026,
+
+491
+00:33:48,572 --> 00:33:52,055
+secondo stime della Commissione Europea, la Spagna avrà
+
+492
+00:33:52,119 --> 00:33:55,666
+un totale di spesa pubblica tra
+
+493
+00:33:56,275 --> 00:33:58,875
+Stato centrale, comunità autonome,
+
+494
+00:33:59,661 --> 00:34:02,325
+enti locali, previdenza sociale,
+
+495
+00:34:02,951 --> 00:34:07,027
+interessi sul debito di circa 820 miliardi
+
+496
+00:34:07,268 --> 00:34:10,959
+di euro. Quindi se Vox vuole tagliarne
+
+497
+00:34:11,459 --> 00:34:15,468
+112, con un complesso algoritmo Vox vuole tagliare
+
+498
+00:34:15,968 --> 00:34:19,223
+il 13,6% del totale della
+
+499
+00:34:19,723 --> 00:34:23,677
+spesa pubblica spagnola, roba che nemmeno la Thatcher
+
+500
+00:34:23,759 --> 00:34:27,715
+agli steroidi. A fronte di questi tagli
+
+501
+00:34:27,956 --> 00:34:31,791
+Vox propone tagli di imposta per 40 miliardi,
+
+502
+00:34:32,762 --> 00:34:36,420
+quindi come vedete c'è un saldo che serve ad abbattere lo stock di debito,
+
+503
+00:34:36,533 --> 00:34:39,691
+40 miliardi di tagli di imposta concentrati sull'IRPEF,
+
+504
+00:34:40,430 --> 00:34:43,654
+sull'IVA, sull'imposta sulle società,
+
+505
+00:34:43,687 --> 00:34:46,652
+la nostra IRES, e sui contributi all'energia elettrica.
+
+506
+00:34:48,586 --> 00:34:52,731
+Tra l'altro è interessante notare che Vox paragona
+
+507
+00:34:53,398 --> 00:34:56,177
+il cosiddetto miracolo spagnolo,
+
+508
+00:34:56,209 --> 00:35:00,029
+paragona l'economia spagnola a un atleta
+
+509
+00:35:00,077 --> 00:35:04,100
+dopato, e lo fa citando
+
+510
+00:35:04,164 --> 00:35:06,435
+i fondi del Next Generation EU,
+
+511
+00:35:08,271 --> 00:35:11,917
+e anche tra le componenti di crescita dopata
+
+512
+00:35:12,417 --> 00:35:16,436
+un'immigrazione che fa aumentare il PIL ma non la
+
+513
+00:35:16,936 --> 00:35:20,611
+produttività. Ne ho parlato, ne sto parlando da un paio d'anni
+
+514
+00:35:21,334 --> 00:35:25,910
+richiamando la vostra attenzione sulla necessità di distinguere
+
+515
+00:35:26,410 --> 00:35:30,325
+tra la crescita del PIL complessivo e
+
+516
+00:35:30,825 --> 00:35:34,323
+la crescita del PIL pro capite, perché si può
+
+517
+00:35:34,823 --> 00:35:37,952
+avere una crescita del PIL complessivo ma trovarsi in quella che si
+
+518
+00:35:38,452 --> 00:35:41,957
+può definire recessione del PIL pro capite.
+
+519
+00:35:42,087 --> 00:35:45,635
+Il Canada è stato in una situazione di questo
+
+520
+00:35:46,135 --> 00:35:49,927
+tipo. È vero che la Spagna è l'economia
+
+521
+00:35:50,864 --> 00:35:54,304
+di maggiori dimensioni con la crescita più rapida dell'Eurozona.
+
+522
+00:35:54,417 --> 00:35:58,618
+Quest'anno dovrebbe crescere del 2,6%, mentre la
+
+523
+00:35:59,118 --> 00:36:01,252
+media dell'Eurozona è +0,9%.
+
+524
+00:36:02,916 --> 00:36:06,732
+È vero che hanno un deficit che lo scorso anno è stato
+
+525
+00:36:07,232 --> 00:36:11,307
+del 2,2% di PIL, quindi meno dell'obiettivo
+
+526
+00:36:11,807 --> 00:36:14,405
+del 2,5% concordato con la Commissione Europea.
+
+527
+00:36:15,657 --> 00:36:19,333
+È vero che il loro debito è sceso a fine
+
+528
+00:36:19,833 --> 00:36:23,668
+2025 al 100,7%, mentre durante
+
+529
+00:36:23,989 --> 00:36:27,087
+la pandemia aveva toccato il 124%.
+
+530
+00:36:27,360 --> 00:36:30,956
+Quindi possiamo dire che è un trionfo? Possiamo fare
+
+531
+00:36:31,456 --> 00:36:34,664
+come dice Elly Schlein, no, che è talmente un trionfo che
+
+532
+00:36:34,680 --> 00:36:38,195
+infatti Sánchez è stato mandato rapidamente a
+
+533
+00:36:38,695 --> 00:36:42,208
+casa. È vero che ci sono problemi di corruzione, oppure, come dice
+
+534
+00:36:42,866 --> 00:36:46,510
+il fine intellettuale del Partito Democratico Goffredo Bettini,
+
+535
+00:36:46,542 --> 00:36:50,459
+c'è stata una manina o una manona che ha voluto far pagare
+
+536
+00:36:50,973 --> 00:36:54,456
+a Sánchez l'opposizione a Trump e
+
+537
+00:36:54,648 --> 00:36:58,100
+la posizione favorevole allo Stato di Palestina e contro
+
+538
+00:36:58,196 --> 00:37:01,438
+Israele. Come vedete, nel Partito Democratico
+
+539
+00:37:01,631 --> 00:37:05,002
+vengono coltivati cospirazionismi come se non ci fosse
+
+540
+00:37:05,018 --> 00:37:08,099
+un domani. Però torniamo alla Spagna, chiudiamo l'inciso.
+
+541
+00:37:08,307 --> 00:37:11,933
+È vero che il deficit spagnolo è contenuto in una maniera
+
+542
+00:37:12,061 --> 00:37:15,141
+sicuramente invidiabile anche da parte italiana, che pure
+
+543
+00:37:15,591 --> 00:37:20,179
+sul deficit PIL non sta facendo male. Però Bruxelles
+
+544
+00:37:20,885 --> 00:37:24,494
+nelle previsioni di autunno per quest'anno ha
+
+545
+00:37:24,526 --> 00:37:28,585
+stimato uno scostamento cumulato
+
+546
+00:37:29,085 --> 00:37:33,831
+della traiettoria di spesa spagnola pari allo 0,9%
+
+547
+00:37:34,232 --> 00:37:37,891
+del PIL, già tenendo conto della flessibilità
+
+548
+00:37:38,391 --> 00:37:42,324
+concessa per la difesa. La soglia di scostamento
+
+549
+00:37:42,824 --> 00:37:46,435
+è 0,6, quindi lo sforamento di 3 decimi di
+
+550
+00:37:46,483 --> 00:37:50,417
+punto percentuale vale circa 5 miliardi
+
+551
+00:37:50,498 --> 00:37:54,914
+di euro. E tra le misure che hanno determinato lo scostamento
+
+552
+00:37:55,878 --> 00:38:00,856
+della crescita della spesa netta rispetto alla traiettoria concordata
+
+553
+00:38:01,356 --> 00:38:04,964
+da Madrid con Bruxelles ci sono misure come quelle contro il caro
+
+554
+00:38:05,464 --> 00:38:09,643
+energia, che è una misura reversibile che ha già un sunset,
+
+555
+00:38:09,755 --> 00:38:12,848
+cioè ha già un momento in cui verrà staccata salvo proroghe,
+
+556
+00:38:13,537 --> 00:38:17,399
+e l'aumento del costo del lavoro pubblico soprattutto
+
+557
+00:38:17,447 --> 00:38:19,658
+nelle comunità autonome. Ebbene,
+
+558
+00:38:20,892 --> 00:38:24,947
+per il prossimo anno a politiche invariate,
+
+559
+00:38:25,059 --> 00:38:28,312
+quindi assumendo che gli aiuti energetici
+
+560
+00:38:28,584 --> 00:38:32,036
+scadano, lo scostamento cumulato
+
+561
+00:38:32,536 --> 00:38:37,691
+rispetto alla traiettoria di spesa netta diverrebbe pari all'1,3%
+
+562
+00:38:38,060 --> 00:38:41,851
+di PIL, anche se il deficit è
+
+563
+00:38:42,351 --> 00:38:45,016
+atteso scendere al 2,2%.
+
+564
+00:38:45,643 --> 00:38:50,285
+Ma allora perché Dombrovskis
+
+565
+00:38:50,430 --> 00:38:54,237
+minaccia una procedura contro la Spagna? Perché la
+
+566
+00:38:54,285 --> 00:38:58,461
+traiettoria di spesa eccede quella che è stata
+
+567
+00:38:58,961 --> 00:39:02,473
+contrattata con la Commissione Europea lungo l'arco
+
+568
+00:39:02,973 --> 00:39:06,647
+di tempo quadriennale. Non ricordo se la Spagna ha negoziato l'arco
+
+569
+00:39:07,147 --> 00:39:10,419
+settennale come ha fatto l'Italia. E questo
+
+570
+00:39:10,919 --> 00:39:15,394
+sforamento della traiettoria di spesa frena
+
+571
+00:39:16,117 --> 00:39:19,166
+la riduzione del rapporto debito PIL. Quindi anche
+
+572
+00:39:19,666 --> 00:39:23,596
+se il debito PIL sta scendendo, scende meno di quanto
+
+573
+00:39:24,096 --> 00:39:27,637
+era previsto scendere in base al piano
+
+574
+00:39:28,550 --> 00:39:32,331
+di traiettoria della spesa netta concordato tra Madrid
+
+575
+00:39:32,652 --> 00:39:37,122
+e Bruxelles. Quindi il nuovo governo spagnolo di Núñez Feijóo
+
+576
+00:39:37,622 --> 00:39:41,367
+parte ad handicap per sforamenti altrui e
+
+577
+00:39:41,867 --> 00:39:46,030
+sicuramente userà questo alibi anche in caso l'audit
+
+578
+00:39:46,735 --> 00:39:50,019
+non producesse sorprese negative in
+
+579
+00:39:50,519 --> 00:39:53,704
+termini di buchi aggiuntivi fatti da Sánchez e occultati
+
+580
+00:39:53,720 --> 00:39:57,153
+alla pubblica vista. Ecco perché il Partito
+
+581
+00:39:57,653 --> 00:40:01,485
+Popolare promette di negoziare nuovi obiettivi di deficit e
+
+582
+00:40:01,985 --> 00:40:05,786
+debito con l'Unione Europea, di presentare un nuovo bilancio al
+
+583
+00:40:05,818 --> 00:40:09,749
+Parlamento spagnolo entro marzo al più tardi, con l'obiettivo
+
+584
+00:40:10,249 --> 00:40:14,916
+di portare il debito nettamente al di sotto del 95%
+
+585
+00:40:14,964 --> 00:40:18,895
+del PIL entro 4 anni. Quindi che
+
+586
+00:40:19,395 --> 00:40:23,518
+dire, noi vedremo i primi 100 giorni di questo possibile
+
+587
+00:40:23,646 --> 00:40:27,502
+o probabile governo Partido Popular-Vox
+
+588
+00:40:28,225 --> 00:40:32,144
+e cercheremo di capire se i sogni muoiono all'alba. Però entrambi
+
+589
+00:40:32,626 --> 00:40:36,369
+puntano a forti tagli di spesa, più o meno.
+
+590
+00:40:36,642 --> 00:40:40,177
+Sicuramente Vox è più draconiano e più irrealistico.
+
+591
+00:40:41,317 --> 00:40:45,398
+Ad esempio, sulle pensioni i popolari puntano
+
+592
+00:40:45,494 --> 00:40:48,723
+a qualcosa di meno traumatico. E quindi
+
+593
+00:40:49,223 --> 00:40:53,119
+vedremo anche qui come andrà a finire. Io prometto
+
+594
+00:40:53,619 --> 00:40:56,713
+di non spoilerare, ma una mia idea me la sono fatta,
+
+595
+00:40:57,460 --> 00:41:01,400
+perché è chiaro che ho visto, purtroppo perché non sono giovane,
+
+596
+00:41:01,610 --> 00:41:05,631
+un elevato numero di elezioni in Italia e all'estero
+
+597
+00:41:06,131 --> 00:41:09,756
+dove c'erano queste grandissime promesse che poi finivano regolarmente
+
+598
+00:41:09,934 --> 00:41:14,063
+in nulla. Ora restiamo in Europa
+
+599
+00:41:15,504 --> 00:41:19,082
+e parliamo del settore auto, del dell'agonizzante
+
+600
+00:41:19,582 --> 00:41:23,305
+settore auto europeo, perché è uscito un articolo
+
+601
+00:41:23,805 --> 00:41:27,993
+del Financial Times che segnala, secondo un'analisi di ACEA, che non
+
+602
+00:41:28,058 --> 00:41:32,344
+è la multiutility romana, eh, l'ACEA è l'Associazione Europea
+
+603
+00:41:32,377 --> 00:41:35,154
+dei Costruttori Automobilistici. Ebbene,
+
+604
+00:41:36,069 --> 00:41:39,505
+secondo uno studio di ACEA, che in realtà è uno studio del Boston
+
+605
+00:41:39,602 --> 00:41:44,273
+Consulting Group che ACEA richiama, ben il 70% delle
+
+606
+00:41:44,773 --> 00:41:48,615
+auto elettriche e ibride plug-in attualmente vendute
+
+607
+00:41:49,115 --> 00:41:52,909
+nell'Unione Europea non è idoneo a beneficiare dei
+
+608
+00:41:52,989 --> 00:41:56,915
+sussidi del programma Made in Europe previsti
+
+609
+00:41:57,235 --> 00:42:00,680
+per proteggere i produttori automobilistici della regione
+
+610
+00:42:01,180 --> 00:42:04,526
+dai concorrenti cinesi. Quindi ACEA sta facendo una
+
+611
+00:42:05,026 --> 00:42:09,493
+pressione furibonda sull'Unione Europea per rallentare l'introduzione
+
+612
+00:42:09,525 --> 00:42:13,794
+di queste norme e dare ai costruttori più tempo per adeguarsi.
+
+613
+00:42:13,923 --> 00:42:17,408
+Allora cerchiamo di inquadrare i termini della questione.
+
+614
+00:42:18,484 --> 00:42:21,584
+Dobbiamo parlare dell'Industrial Accelerator Act,
+
+615
+00:42:22,339 --> 00:42:26,869
+che è ancora in consultazione, o meglio in discussione tra
+
+616
+00:42:26,933 --> 00:42:31,061
+i paesi, che fissa le condizioni
+
+617
+00:42:31,510 --> 00:42:34,803
+affinché un modello di
+
+618
+00:42:35,303 --> 00:42:38,915
+auto possa accedere agli incentivi nazionali e
+
+619
+00:42:39,415 --> 00:42:42,996
+locali per acquisto, leasing o
+
+620
+00:42:43,496 --> 00:42:47,479
+appalti pubblici di qualsiasi tipo. I costruttori
+
+621
+00:42:47,575 --> 00:42:51,608
+occidentali temono che i concorrenti cinesi riescano
+
+622
+00:42:52,108 --> 00:42:55,690
+ad adeguarsi prima di loro. E qui arriviamo a quello che è un vero
+
+623
+00:42:56,190 --> 00:43:00,108
+e proprio ironico psicodramma, perché la policy Made
+
+624
+00:43:00,608 --> 00:43:04,720
+in Europe è il prodotto soprattutto delle spinte
+
+625
+00:43:04,833 --> 00:43:09,056
+francesi per salvare i propri costruttori dalla minaccia cinese.
+
+626
+00:43:09,265 --> 00:43:12,990
+E tra gli incumbent, tra i costruttori cosiddetti legacy,
+
+627
+00:43:13,873 --> 00:43:17,919
+Volkswagen e Stellantis sono stati forti sostenitori
+
+628
+00:43:18,240 --> 00:43:22,367
+dell'iniziativa. Però Renault ha lanciato
+
+629
+00:43:22,867 --> 00:43:26,509
+l'allarme perché un terzo dei suoi
+
+630
+00:43:27,009 --> 00:43:30,202
+modelli elettrici più venduti, come la R5 e la
+
+631
+00:43:30,702 --> 00:43:34,551
+nuova Twingo, rischia di non ottenere lo status di Made
+
+632
+00:43:35,051 --> 00:43:38,738
+in Europe malgrado siano assemblati in Francia e
+
+633
+00:43:39,238 --> 00:43:42,123
+Slovenia, perché le norme sono complesse,
+
+634
+00:43:42,797 --> 00:43:46,407
+soprattutto l'identificazione delle regole di origine e sui
+
+635
+00:43:46,907 --> 00:43:50,947
+contenuti, e la transizione che inizierà nel 2028 è giudicata troppo breve.
+
+636
+00:43:51,155 --> 00:43:53,995
+E qui bisogna dare qualche numero, un numero soprattutto.
+
+637
+00:43:54,075 --> 00:44:00,017
+Renault ha dichiarato che il 45%
+
+638
+00:44:00,293 --> 00:44:03,590
+dei componenti della Twingo proviene dalla
+
+639
+00:44:03,704 --> 00:44:06,985
+Cina. Perché? Per ridurre
+
+640
+00:44:07,049 --> 00:44:10,427
+i costi, altrimenti nessuno compra
+
+641
+00:44:10,927 --> 00:44:15,160
+le auto, soprattutto le city car. Come vedete, è un'epifania sconvolgente.
+
+642
+00:44:17,100 --> 00:44:20,754
+Boston Consulting Group ha preso i dati di 5 costruttori
+
+643
+00:44:21,562 --> 00:44:24,957
+che insieme rappresentano il 40% del mercato
+
+644
+00:44:25,516 --> 00:44:28,905
+comunitario delle auto ha applicato
+
+645
+00:44:28,921 --> 00:44:32,455
+alle loro vendite di elettriche e di plug-in hybrid i
+
+646
+00:44:32,955 --> 00:44:36,168
+requisiti previsti a 3 anni dall'entrata in vigore a filiere
+
+647
+00:44:36,264 --> 00:44:40,172
+invariate e ha scoperto che risulterebbe conforme
+
+648
+00:44:40,285 --> 00:44:44,247
+solo il 29% delle vendite
+
+649
+00:44:45,223 --> 00:44:46,818
+con la proposta della Commissione.
+
+650
+00:44:48,836 --> 00:44:52,072
+E il nodo principale, ma non unico vista la situazione
+
+651
+00:44:52,572 --> 00:44:56,292
+della Renault con la Twingo, è la batteria. La Commissione Europea vuole
+
+652
+00:44:57,507 --> 00:45:01,929
+che 5 componenti della batteria siano ammissibili,
+
+653
+00:45:03,110 --> 00:45:06,323
+quindi approvvigionati all'interno dell'Unione, entro 3 anni.
+
+654
+00:45:07,324 --> 00:45:11,200
+Dopo 3 anni. La mediazione della presidenza di turno irlandese ne chiede
+
+655
+00:45:11,280 --> 00:45:12,507
+4 dopo 4 anni.
+
+656
+00:45:14,526 --> 00:45:18,642
+Questa però ricorda l'ambizione dell'Unione Europea
+
+657
+00:45:19,142 --> 00:45:22,894
+di arrivare a ordinare alle filiere per edicte di
+
+658
+00:45:22,975 --> 00:45:26,541
+diversificare i fornitori per evitare la concentrazione del
+
+659
+00:45:27,041 --> 00:45:31,286
+rischio. Ma cosa si può fare se i fornitori alternativi
+
+660
+00:45:31,786 --> 00:45:35,677
+non esistono o hanno dimensioni inferiori alla soglia
+
+661
+00:45:36,177 --> 00:45:40,385
+di economicità? Quindi l'Unione
+
+662
+00:45:40,885 --> 00:45:44,811
+Europea lancia i cronoprogrammi e poi attende che la realtà si adegui.
+
+663
+00:45:45,005 --> 00:45:47,072
+Peccato che non funzioni così.
+
+664
+00:45:49,402 --> 00:45:52,610
+Oramai i costruttori legacy, gli incumbent,
+
+665
+00:45:52,658 --> 00:45:55,031
+passano il tempo a lanciare allarmi,
+
+666
+00:45:55,704 --> 00:45:58,912
+ma non è chiaro esattamente cosa vogliano, in che arco
+
+667
+00:45:59,412 --> 00:46:03,001
+temporale. Sono passati dal fate presto al non fate
+
+668
+00:46:03,501 --> 00:46:07,507
+così presto. L'obiettivo dell'Industrial
+
+669
+00:46:08,007 --> 00:46:11,821
+Accelerator Act è quello di favorire la localizzazione della
+
+670
+00:46:12,321 --> 00:46:15,993
+produzione, ma detto così non vuol dire nulla. Se poi le regole
+
+671
+00:46:16,493 --> 00:46:20,056
+di origine e di contenuto vengono progressivamente annacquate,
+
+672
+00:46:20,184 --> 00:46:24,825
+il punto vero è dove si va a porre l'asticella
+
+673
+00:46:25,325 --> 00:46:29,642
+per considerare la produzione come locale. Nel frattempo
+
+674
+00:46:29,723 --> 00:46:35,199
+però i cinesi di BYD, che già costruiscono
+
+675
+00:46:35,699 --> 00:46:39,759
+in Ungheria, sono in trattative per rilevare un ex stabilimento
+
+676
+00:46:40,259 --> 00:46:44,272
+della INEOS nella Mosella in Francia dove si costruivano le Smart
+
+677
+00:46:44,593 --> 00:46:48,188
+e che occupa 900 persone. Non ci sono ancora i
+
+678
+00:46:48,688 --> 00:46:52,764
+dettagli, si ritiene che verranno annunciati il prossimo gennaio
+
+679
+00:46:53,325 --> 00:46:57,435
+durante l'evento Choose France, quello sugli investimenti diretti
+
+680
+00:46:57,935 --> 00:47:00,918
+esteri in Francia, sarà l'ultimo di Emmanuel Macron.
+
+681
+00:47:02,090 --> 00:47:05,798
+E qui però serve un'ulteriore precisazione, so che è complessa
+
+682
+00:47:06,298 --> 00:47:09,619
+la materia, ma serve a evitare di buttarla in caciara o di
+
+683
+00:47:10,119 --> 00:47:13,584
+fare chiacchiere da bar come quelle che sentite nei teatrini televisivi o
+
+684
+00:47:14,084 --> 00:47:17,823
+leggete sui quotidiani. L'Industrial Accelerator Act
+
+685
+00:47:17,887 --> 00:47:21,917
+riguarda la cornice comune dell'Unione Europea per rendere
+
+686
+00:47:22,417 --> 00:47:26,076
+ammissibili i sussidi pubblici a elettriche e
+
+687
+00:47:26,576 --> 00:47:30,652
+plug-in hybrid. Però i paesi hanno già
+
+688
+00:47:31,069 --> 00:47:34,907
+ora, in varia misura, dei programmi interni
+
+689
+00:47:35,407 --> 00:47:38,086
+di sussidio agli acquisti o alla ricerca e sviluppo.
+
+690
+00:47:39,098 --> 00:47:42,936
+Ovviamente Con il limite della
+
+691
+00:47:43,436 --> 00:47:45,968
+crisi fiscale che oramai avvolge tutta l'Europa.
+
+692
+00:47:47,350 --> 00:47:51,029
+Allora, fermo restando che appunto il Made in Europe
+
+693
+00:47:51,111 --> 00:47:52,950
+non è ancora entrato in vigore,
+
+694
+00:47:54,806 --> 00:47:58,612
+cosa accadrebbe se il prossimo presidente francese
+
+695
+00:47:59,112 --> 00:48:02,970
+si sentisse dire da Renault o da Stellantis che il Made in
+
+696
+00:48:03,470 --> 00:48:06,451
+Europe, l'Industrial Accelerator Act, li mette nei guai?
+
+697
+00:48:07,329 --> 00:48:11,083
+E paradossalmente li mette a svantaggio competitivo, come di fatto
+
+698
+00:48:11,197 --> 00:48:14,842
+Renault ha già iniziato a dire, che il
+
+699
+00:48:14,908 --> 00:48:18,382
+presidente francese direbbe: allora fermiamo il Made in Europe.
+
+700
+00:48:19,730 --> 00:48:22,988
+E i tedeschi? I tedeschi hanno ancora delle tasche relativamente
+
+701
+00:48:23,488 --> 00:48:28,345
+profonde, allora non potrebbero alla fine decidere di liberarsi della
+
+702
+00:48:28,845 --> 00:48:32,472
+cornice europea e fare da soli, con gli aiuti di Stato,
+
+703
+00:48:33,096 --> 00:48:36,910
+che sta diventando la loro attività preferita, almeno finché avranno soldi.
+
+704
+00:48:38,304 --> 00:48:42,391
+Se i costruttori incumbent legacy non
+
+705
+00:48:42,891 --> 00:48:46,349
+ce la fanno a restare competitivi tra virgolette rispetto
+
+706
+00:48:46,849 --> 00:48:50,900
+ai cinesi, nemmeno nella cornice dell'Industrial
+
+707
+00:48:51,400 --> 00:48:56,252
+Accelerator Act, i governi nazionali spingeranno
+
+708
+00:48:56,752 --> 00:49:00,052
+per allentare i requisiti del Made
+
+709
+00:49:00,552 --> 00:49:04,496
+in Europe per disapplicarlo, ma in questo caso i cinesi
+
+710
+00:49:04,996 --> 00:49:08,764
+avrebbero ancora meno ostacoli alla loro marcia
+
+711
+00:49:09,264 --> 00:49:13,177
+trionfale di colonizzazione e ci ritroveremmo non al punto di partenza
+
+712
+00:49:13,677 --> 00:49:17,055
+ma peggio. Qui poi, attenzione,
+
+713
+00:49:17,168 --> 00:49:21,471
+quando parliamo di Made in Europe parliamo di ammissibilità
+
+714
+00:49:21,600 --> 00:49:25,153
+di programmi di sussidio pubblico, nella cornice
+
+715
+00:49:25,653 --> 00:49:29,102
+degli aiuti di Stato. Ma se un costruttore venuto da fuori e
+
+716
+00:49:29,134 --> 00:49:32,406
+localizzato in Unione Europea riesce a essere
+
+717
+00:49:32,906 --> 00:49:36,877
+competitivo nelle sue offerte senza usare soldi
+
+718
+00:49:36,909 --> 00:49:40,061
+pubblici, è comunque game over per gli incumbent.
+
+719
+00:49:41,746 --> 00:49:46,503
+E quindi è in corso questa sorta di allentamento
+
+720
+00:49:47,003 --> 00:49:51,024
+degli originari ambiziosi obiettivi, perché La presidenza
+
+721
+00:49:51,524 --> 00:49:54,819
+irlandese, la presidenza a rotazione dell'Unione Europea che
+
+722
+00:49:55,319 --> 00:49:58,761
+oramai volge praticamente al termine, ha proposto di
+
+723
+00:50:00,128 --> 00:50:04,101
+consentire a un produttore di considerare conforme
+
+724
+00:50:04,601 --> 00:50:09,060
+la flotta se il 75% delle
+
+725
+00:50:09,560 --> 00:50:13,247
+sue auto è prodotto in Europa o se il 70%
+
+726
+00:50:15,502 --> 00:50:18,659
+Il 70% conforme se svolge nella regione la
+
+727
+00:50:18,691 --> 00:50:21,703
+metà delle proprie attività di ricerca e sviluppo.
+
+728
+00:50:22,937 --> 00:50:26,142
+La proposta originaria della Commissione Europea
+
+729
+00:50:26,642 --> 00:50:29,891
+puntava all'85%, ma anche con
+
+730
+00:50:29,988 --> 00:50:33,962
+questa mediazione della presidenza di turno irlandese,
+
+731
+00:50:34,635 --> 00:50:38,320
+la percentuale di veicoli conformi, secondo lo studio del
+
+732
+00:50:38,820 --> 00:50:41,333
+Boston Consulting Group a 3 anni, sale al 31%.
+
+733
+00:50:42,569 --> 00:50:45,887
+Quindi è pressoché scontato che ACEA
+
+734
+00:50:46,387 --> 00:50:51,314
+aumenterà furiosamente la pressione. Così facendo apriranno
+
+735
+00:50:51,347 --> 00:50:54,710
+la stalla completamente alle auto cinesi.
+
+736
+00:50:56,457 --> 00:51:00,257
+L'Unione Europea fissa dei cronoprogrammi
+
+737
+00:51:00,757 --> 00:51:03,576
+e la realtà si incarica di smontarli.
+
+738
+00:51:05,250 --> 00:51:08,585
+È vero che sono stati i costruttori europei
+
+739
+00:51:09,085 --> 00:51:10,953
+a invocare l'introduzione del Made in Europe,
+
+740
+00:51:12,748 --> 00:51:17,155
+Però in questo momento rischiano di passare dal maledetti
+
+741
+00:51:18,036 --> 00:51:21,241
+voi della Commissione avete introdotto l'auto elettrica e ci
+
+742
+00:51:21,741 --> 00:51:26,048
+state uccidendo al maledetti voi della Commissione state cercando
+
+743
+00:51:26,548 --> 00:51:29,702
+di proteggerci con contenuto locale e ci state uccidendo.
+
+744
+00:51:30,936 --> 00:51:35,118
+Nel mezzo di questo psicodramma che Ionescu
+
+745
+00:51:35,618 --> 00:51:39,368
+avrebbe molto apprezzato abbiamo Qualche genio
+
+746
+00:51:39,868 --> 00:51:43,639
+italiano che guarda il mondo da un oblò di Internet Explorer
+
+747
+00:51:44,025 --> 00:51:48,392
+e si mette a farfugliare di neutralità tecnologica,
+
+748
+00:51:48,424 --> 00:51:52,165
+qualsiasi cosa ciò significhi, e di biocarburanti.
+
+749
+00:51:52,278 --> 00:51:56,693
+Magari pensano di essere il Brasile e di fare un favore obliquo
+
+750
+00:51:57,095 --> 00:52:01,269
+ma corposo agli agricoltori, che notoriamente senza sussidi farebbero
+
+751
+00:52:01,350 --> 00:52:04,610
+una brutta fine. Allora,
+
+752
+00:52:05,285 --> 00:52:08,675
+nell'ormai remoto 2024 io
+
+753
+00:52:09,175 --> 00:52:12,676
+ho scritto un articolo che si intitola, e potete trovarlo sul
+
+754
+00:52:13,176 --> 00:52:15,617
+mio sito, Auto elettrica: la Cina ha vinto,
+
+755
+00:52:15,633 --> 00:52:17,384
+l'Europa ha perso.
+
+756
+00:52:18,300 --> 00:52:21,787
+Confermo tutto. Si tratta solo di gestire il
+
+757
+00:52:21,867 --> 00:52:25,852
+declino della filiera automotive indigena
+
+758
+00:52:25,949 --> 00:52:29,788
+e il suo drastico ridimensionamento senza
+
+759
+00:52:30,288 --> 00:52:32,004
+provocare sommovimenti sociali.
+
+760
+00:52:33,417 --> 00:52:37,769
+A fine corsa, se la situazione dovesse ulteriormente deteriorarsi,
+
+761
+00:52:37,833 --> 00:52:41,847
+i politici nazionali sceglieranno con
+
+762
+00:52:41,927 --> 00:52:46,166
+alta probabilità di frenare l'emorragia locale
+
+763
+00:52:46,666 --> 00:52:49,827
+di occupazione anche accettando offerte al ribasso,
+
+764
+00:52:49,955 --> 00:52:54,275
+ad esempio dando il via libera agli impianti cacciavite cinesi
+
+765
+00:52:54,918 --> 00:52:58,026
+che continuerebbero a essere chiamati localizzazione,
+
+766
+00:52:58,235 --> 00:53:01,085
+altro che Industrial Accelerator Act.
+
+767
+00:53:01,181 --> 00:53:04,579
+L'Industrial Accelerator Act, almeno per quanto
+
+768
+00:53:05,079 --> 00:53:09,412
+riguarda l'automotive, rischia di nascere morto o
+
+769
+00:53:09,912 --> 00:53:13,521
+di subire una diluizione che di fatto lo rende morto.
+
+770
+00:53:15,150 --> 00:53:18,780
+Il tutto senza contare che se gli europei dovessero
+
+771
+00:53:19,280 --> 00:53:23,109
+essere molto assertivi ma non possono perché non hanno leverage,
+
+772
+00:53:23,158 --> 00:53:26,925
+i cinesi possono dargli la mazzata finale
+
+773
+00:53:27,086 --> 00:53:30,677
+calibrando la fornitura di magneti e terre rare,
+
+774
+00:53:30,790 --> 00:53:33,500
+cioè soffocando questa fornitura.
+
+775
+00:53:35,323 --> 00:53:38,628
+E quindi vedremo anche qui, fermo restando
+
+776
+00:53:39,128 --> 00:53:42,404
+che dal prossimo 1° gennaio a presiedere l'Associazione Europea dei
+
+777
+00:53:42,904 --> 00:53:46,549
+Costruttori Automobilistici arriverà il CEO di Stellantis,
+
+778
+00:53:46,597 --> 00:53:50,483
+Antonio Filosa, il quale necessita di grandi auguri,
+
+779
+00:53:50,596 --> 00:53:54,571
+lui e l'industria automobilistica
+
+780
+00:53:54,992 --> 00:53:59,008
+europea. Questa settimana
+
+781
+00:53:59,911 --> 00:54:05,303
+ho letto uno studio del think
+
+782
+00:54:05,803 --> 00:54:10,666
+tank Bruegel che parte dall'analisi
+
+783
+00:54:10,714 --> 00:54:15,077
+di un contesto. In Europa abbiamo una crisi permanente
+
+784
+00:54:15,319 --> 00:54:18,874
+dei sistemi pensionistici, che, come sanno
+
+785
+00:54:19,374 --> 00:54:23,458
+oramai anche i sassi, è causata da invecchiamento della popolazione,
+
+786
+00:54:23,571 --> 00:54:27,226
+riduzione della quota attiva della popolazione medesima,
+
+787
+00:54:27,275 --> 00:54:30,991
+una crisi fiscale in aggravamento anche a causa di deindustrializzazione.
+
+788
+00:54:33,106 --> 00:54:36,994
+Tutto ciò teoricamente alimenta un rischio di povertà durante
+
+789
+00:54:37,494 --> 00:54:40,787
+l'età anziana. La verità è che soprattutto in Italia,
+
+790
+00:54:40,819 --> 00:54:44,136
+ma non solo in Italia, il rischio povertà è invece spostato sui
+
+791
+00:54:44,636 --> 00:54:48,263
+giovani. Questa crisi della previdenza
+
+792
+00:54:48,359 --> 00:54:51,678
+è acuita dalla presenza di sistemi
+
+793
+00:54:51,886 --> 00:54:55,237
+a ripartizione, i cosiddetti pay as you go,
+
+794
+00:54:56,119 --> 00:54:59,887
+dove i lavoratori attivi pagano le pensioni
+
+795
+00:55:00,223 --> 00:55:03,943
+a chi ha smesso di lavorare. E poi in Europa,
+
+796
+00:55:04,055 --> 00:55:07,390
+tra tutte le criticità, tra questo rosario di criticità,
+
+797
+00:55:08,561 --> 00:55:12,232
+abbiamo un gap di investimento, nel senso che investiamo
+
+798
+00:55:12,732 --> 00:55:16,885
+troppo poco rispetto al PIL, E questo è causa ed effetto
+
+799
+00:55:17,385 --> 00:55:21,058
+di mercati dei capitali che in generale sono molto
+
+800
+00:55:21,558 --> 00:55:24,156
+poco sviluppati rispetto agli Stati Uniti.
+
+801
+00:55:25,087 --> 00:55:28,410
+Ora, sino a questo momento i governi hanno messo
+
+802
+00:55:28,939 --> 00:55:33,016
+una toppa prendendo a martellate i parametri dei
+
+803
+00:55:33,097 --> 00:55:37,109
+sistemi previdenziali attraverso il cosiddetto aggiustamento
+
+804
+00:55:37,609 --> 00:55:42,326
+parametrico, cioè si varia la copertura pensionistica riducendola
+
+805
+00:55:42,486 --> 00:55:45,889
+si aumenta l'età di pensionamento, si aumenta l'entità
+
+806
+00:55:45,937 --> 00:55:49,950
+dei contributi che lavoratori e datori di lavoro devono versare
+
+807
+00:55:50,450 --> 00:55:53,962
+per tenere il sistema in equilibrio. Però questi aggiustamenti parametrici,
+
+808
+00:55:54,620 --> 00:55:58,183
+oltre a essere politicamente sempre meno percorribili,
+
+809
+00:55:58,247 --> 00:56:01,666
+non bastano più perché il sistema è prossimo al punto di
+
+810
+00:56:02,166 --> 00:56:05,951
+rottura. Non fosse altro che se noi continuiamo ad aumentare l'aggravio
+
+811
+00:56:06,642 --> 00:56:10,620
+sul costo del lavoro della contribuzione previdenziale
+
+812
+00:56:11,053 --> 00:56:14,854
+mettiamo l'ultimo, l'ennesimo e probabilmente ultimo chiodo
+
+813
+00:56:14,903 --> 00:56:17,340
+nella bara della nostra competitività.
+
+814
+00:56:18,752 --> 00:56:22,633
+Ci sono dei paesi che finora hanno fatto affidamento pressoché
+
+815
+00:56:22,698 --> 00:56:27,172
+esclusivo sui sistemi a ripartizione: i
+
+816
+00:56:27,672 --> 00:56:31,150
+3 grandi paesi europei Germania, Francia e Italia. In Germania,
+
+817
+00:56:32,241 --> 00:56:35,513
+accogliendo la proposta di una commissione di riforma
+
+818
+00:56:36,013 --> 00:56:40,345
+della previdenza, hanno deciso di affiancare alla pensione pubblica
+
+819
+00:56:40,845 --> 00:56:44,664
+a ripartizione una componente obbligatoria a capitalizzazione
+
+820
+00:56:45,547 --> 00:56:49,433
+con contributi aggiuntivi. Quindi l'aliquota contributiva
+
+821
+00:56:49,497 --> 00:56:52,692
+a regime aumenterà di 2 punti percentuali,
+
+822
+00:56:53,591 --> 00:56:56,867
+il che vuol dire che il costo del lavoro aumenterà di
+
+823
+00:56:57,367 --> 00:57:00,753
+questa misura, il che vuol dire che il netto in busta diminuirà della metà
+
+824
+00:57:00,801 --> 00:57:04,975
+di questa misura perché Questo aumento è diviso a metà tra datore
+
+825
+00:57:05,475 --> 00:57:09,407
+di lavoro e lavoratore. Questo versamento
+
+826
+00:57:09,907 --> 00:57:14,304
+obbligatorio finisce su conti individuali a capitalizzazione
+
+827
+00:57:14,804 --> 00:57:18,142
+e viene investito centralmente in un fondo pubblico
+
+828
+00:57:19,105 --> 00:57:22,429
+che dal 2032 dovrebbe
+
+829
+00:57:23,521 --> 00:57:27,503
+prevedere la possibilità di erogazione di rendite vitalizie.
+
+830
+00:57:28,113 --> 00:57:31,565
+In Francia buio pesto. C'è stato il tentativo
+
+831
+00:57:32,065 --> 00:57:36,045
+durante le discussioni sulla legge di bilancio di introdurre al Senato un emendamento
+
+832
+00:57:36,928 --> 00:57:40,990
+per aumentare la contribuzione e creare una piccola
+
+833
+00:57:41,103 --> 00:57:44,202
+gamba di capitalizzazione nella contribuzione obbligatoria,
+
+834
+00:57:44,234 --> 00:57:47,172
+ma è stato affossato. Poi, come sapete,
+
+835
+00:57:48,023 --> 00:57:52,342
+in Francia, dove sono dei mattacchioni incazzosi,
+
+836
+00:57:54,236 --> 00:57:58,540
+Abbiamo sia Marine Le Pen che Jean-Luc Mélenchon, che attualmente
+
+837
+00:57:59,040 --> 00:58:03,070
+sono i primi due nei sondaggi, che puntano a ridurre l'età pensionabile.
+
+838
+00:58:03,151 --> 00:58:07,186
+Le Pen punta anche ad abbattere la spesa pubblica riducendo
+
+839
+00:58:07,686 --> 00:58:11,076
+l'età pensionabile. Quindi Le Pen sta tentando un esperimento
+
+840
+00:58:11,576 --> 00:58:15,098
+di gravità negativa. In Italia il sistema
+
+841
+00:58:15,598 --> 00:58:19,437
+rimane a ripartizione, anche se da
+
+842
+00:58:20,238 --> 00:58:24,454
+tempo, parecchio tempo ormai, è diventato di tipo contributivo.
+
+843
+00:58:24,566 --> 00:58:28,013
+Cioè, i contributi sono registrati in un
+
+844
+00:58:28,513 --> 00:58:33,095
+montante figurativo individuale e rivalutati secondo
+
+845
+00:58:33,595 --> 00:58:37,744
+la scarsa crescita del PIL. Però la
+
+846
+00:58:38,244 --> 00:58:41,880
+realtà è che i contributi incassati continuano a
+
+847
+00:58:42,380 --> 00:58:46,258
+finanziare le pensioni correnti. Ora, Io ricordo tempo
+
+848
+00:58:46,306 --> 00:58:50,914
+addietro, nel classico moto perpetuo circolare cialtrone che
+
+849
+00:58:51,027 --> 00:58:54,977
+caratterizza la nostra classe digerente, vi fu chi
+
+850
+00:58:55,477 --> 00:58:59,858
+iniziò a farneticare che con il sistema contributivo
+
+851
+00:59:00,018 --> 00:59:03,439
+fosse teoricamente possibile scegliersi la data del pensionamento.
+
+852
+00:59:03,487 --> 00:59:07,597
+Io ricordo che questo era diventato uno dei cavalli di battaglia
+
+853
+00:59:07,645 --> 00:59:09,781
+della buonanima di Silvio Berlusconi.
+
+854
+00:59:11,022 --> 00:59:15,803
+Quando il cinismo politico incrocia l'analfabetismo
+
+855
+00:59:15,819 --> 00:59:18,120
+economico, là ci sono leader politici.
+
+856
+00:59:19,916 --> 00:59:24,211
+Però in Europa, in questo dove i grandi paesi sono inchiodati
+
+857
+00:59:24,711 --> 00:59:28,716
+alla ripartizione e hanno attorno al collo il pietrone dei sistemi
+
+858
+00:59:29,216 --> 00:59:34,389
+previdenziali a ripartizione, abbiamo delle luminose eccezioni: Danimarca,
+
+859
+00:59:34,823 --> 00:59:38,667
+Svezia e Olanda, che hanno dei pilastroni a
+
+860
+00:59:39,167 --> 00:59:42,311
+capitalizzazione affiancati a più esili sistemi pubblici.
+
+861
+00:59:43,001 --> 00:59:47,141
+Questi paesi hanno, in conseguenza di questa situazione,
+
+862
+00:59:47,254 --> 00:59:50,624
+una— si ritiene che sia in conseguenza— una
+
+863
+00:59:51,124 --> 00:59:54,717
+maggiore sostenibilità fiscale, maggiore adeguatezza
+
+864
+00:59:55,217 --> 00:59:59,098
+dei redditi dei pensionati e mercati dei capitali più sviluppati.
+
+865
+00:59:59,933 --> 01:00:04,026
+Cioè, la presenza di sistemi previdenziali a capitalizzazione
+
+866
+01:00:04,526 --> 01:00:07,043
+sembra ridurre le pressioni fiscali di lungo termine.
+
+867
+01:00:08,453 --> 01:00:11,592
+E tutto è bellissimo, però come si fa
+
+868
+01:00:12,336 --> 01:00:17,005
+a portare un sistema a ripartizione verso
+
+869
+01:00:17,746 --> 01:00:21,404
+un sistema prevalentemente a capitalizzazione
+
+870
+01:00:21,919 --> 01:00:26,083
+senza fare esplodere il costo del lavoro con contributi aggiuntivi
+
+871
+01:00:27,586 --> 01:00:31,806
+e senza causare il default degli stati che volessero spostare
+
+872
+01:00:32,306 --> 01:00:35,480
+i contributi da sistemi a ripartizione verso sistemi a
+
+873
+01:00:35,561 --> 01:00:39,093
+capitalizzazione. Io mi ricordo che i liberisti,
+
+874
+01:00:40,056 --> 01:00:43,316
+che sono cosa diversa dai liberali ma ogni
+
+875
+01:00:43,348 --> 01:00:47,089
+tanto si sovrappongono, i liberisti di casa nostra dicevano:
+
+876
+01:00:47,121 --> 01:00:50,846
+facciamo come il Cile! E io ridevo dicendo: guardate che
+
+877
+01:00:51,312 --> 01:00:55,069
+il sistema cileno è una bufala! E infatti il sistema cileno delle
+
+878
+01:00:55,569 --> 01:00:58,569
+pensioni a capitalizzazione è miseramente fallito.
+
+879
+01:00:58,665 --> 01:01:02,553
+Eppure io venivo messo all'indice da liberisti
+
+880
+01:01:03,053 --> 01:01:06,473
+e liberali che mi consideravano un criptocomunista semplicemente perché
+
+881
+01:01:06,973 --> 01:01:11,161
+dicevo che il sistema cileno delle pensioni a capitalizzazione non
+
+882
+01:01:11,661 --> 01:01:15,115
+avrebbe retto, e infatti non ha retto.
+
+883
+01:01:17,566 --> 01:01:21,467
+Come fare allora a evolvere da ripartizione
+
+884
+01:01:21,967 --> 01:01:25,369
+a capitalizzazione senza provocare il default di un paese? Perché quale
+
+885
+01:01:25,869 --> 01:01:29,628
+default? Beh, È ovvio, perché se io oggi smetto di
+
+886
+01:01:30,128 --> 01:01:34,152
+pagare i contributi per pagare le pensioni a qualcuno che sta perseguendo
+
+887
+01:01:34,652 --> 01:01:37,448
+i suoi progetti di vita e che magari ha solo pochi anni più di me,
+
+888
+01:01:38,031 --> 01:01:39,520
+il sistema collassa.
+
+889
+01:01:41,546 --> 01:01:45,182
+Però, come sapete, c'è un paper per
+
+890
+01:01:45,682 --> 01:01:49,643
+ogni tesi e un paper per ogni antitesi, per cui arriva Bruegel
+
+891
+01:01:50,402 --> 01:01:54,279
+con questo kickstart, questo motorino d'avviamento verso
+
+892
+01:01:54,376 --> 01:01:57,811
+i sistemi a capitalizzazione. Come funziona? Lo Stato
+
+893
+01:01:58,554 --> 01:02:03,221
+emette nuovo debito per il 25%
+
+894
+01:02:03,706 --> 01:02:06,740
+del PIL, signori e signore,
+
+895
+01:02:08,305 --> 01:02:11,969
+versa il ricavato in conti pensionistici
+
+896
+01:02:12,114 --> 01:02:14,333
+individuali intestati ai lavoratori.
+
+897
+01:02:16,492 --> 01:02:21,400
+Il sistema pubblico a ripartizione resta in funzione Ma
+
+898
+01:02:21,497 --> 01:02:25,378
+attenzione, l'equilibrio del sistema, quello che dovrebbe
+
+899
+01:02:25,878 --> 01:02:29,694
+rendere meno problematico emettere ulteriore debito
+
+900
+01:02:29,855 --> 01:02:31,719
+per il 25% del PIL,
+
+901
+01:02:33,230 --> 01:02:36,926
+trova soluzione in una soluzione attuarialmente
+
+902
+01:02:37,022 --> 01:02:42,099
+equivalente. Cosa vuol dire neutralità
+
+903
+01:02:42,599 --> 01:02:46,523
+attuariale? Cioè si converte una passività
+
+904
+01:02:47,023 --> 01:02:51,232
+futura implicita le pensioni pubbliche a ripartizione
+
+905
+01:02:51,732 --> 01:02:54,235
+in un esplicito debito pubblico odierno.
+
+906
+01:02:55,070 --> 01:02:56,996
+Quest'ultimo aumenta subito,
+
+907
+01:02:58,281 --> 01:03:01,813
+le prime, cioè le passività future implicite, si riducono in
+
+908
+01:03:02,313 --> 01:03:05,908
+termini di valore attuale. Vi faccio un esempio numerico: io do
+
+909
+01:03:06,887 --> 01:03:10,083
+al lavoratore i soldi raccolti col debito
+
+910
+01:03:10,661 --> 01:03:14,497
+e gli dico, ecco, tieni 20.000 euro sul tuo
+
+911
+01:03:14,997 --> 01:03:18,924
+conto pensione individuale, a parità di montante
+
+912
+01:03:19,424 --> 01:03:23,238
+e di età di pensionamento, però attento perché ti abbasso,
+
+913
+01:03:23,719 --> 01:03:27,808
+che so, il coefficiente di trasformazione quanto
+
+914
+01:03:28,308 --> 01:03:32,379
+basta perché la tua futura pensione pubblica valga
+
+915
+01:03:32,956 --> 01:03:35,394
+in euro di oggi 20.000 euro in meno.
+
+916
+01:03:36,645 --> 01:03:39,323
+E qui è la neutralità attuariale.
+
+917
+01:03:39,548 --> 01:03:43,331
+L'equilibrio attuariale di questa proposta di Bruegel.
+
+918
+01:03:44,966 --> 01:03:48,942
+Questo capitale iniziale darebbe ai lavoratori una
+
+919
+01:03:49,055 --> 01:03:52,742
+partecipazione visibile ai rendimenti finanziari
+
+920
+01:03:53,720 --> 01:03:57,792
+e creerebbe da subito una massa di risparmio sufficiente
+
+921
+01:03:58,289 --> 01:04:02,233
+a far crescere il settore dei fondi pensione, ma anche una massa
+
+922
+01:04:02,733 --> 01:04:06,770
+critica politica, perché serve il supporto dei lavoratori
+
+923
+01:04:06,866 --> 01:04:09,383
+elettori al nuovo regime a capitalizzazione.
+
+924
+01:04:10,012 --> 01:04:13,564
+Poi successivamente una parte dei contributi
+
+925
+01:04:14,064 --> 01:04:17,561
+pensionistici potrebbe essere reindirizzata al nuovo pilastro,
+
+926
+01:04:17,690 --> 01:04:21,370
+anche qui mantenendo la neutralità attuariale.
+
+927
+01:04:23,122 --> 01:04:26,187
+I lavoratori dovrebbero scegliere tra fondi
+
+928
+01:04:26,268 --> 01:04:29,759
+pubblici o fondi privati regolamentati con profili
+
+929
+01:04:30,259 --> 01:04:34,144
+di rischio differenziati per età. Questo è il cosiddetto life
+
+930
+01:04:34,644 --> 01:04:38,317
+cycle. Ebbene, secondo gli autori di
+
+931
+01:04:38,817 --> 01:04:42,524
+questo paper, l'allocazione di
+
+932
+01:04:42,572 --> 01:04:46,056
+fondi pubblici presi a prestito mediante emissione di
+
+933
+01:04:46,104 --> 01:04:49,267
+debito a un altissimo numero
+
+934
+01:04:49,315 --> 01:04:52,944
+di conti previdenziali individuali— in
+
+935
+01:04:53,008 --> 01:04:56,701
+Germania ci sono 53 milioni di persone potenzialmente
+
+936
+01:04:56,798 --> 01:05:00,250
+interessate— equivale a creare
+
+937
+01:05:00,750 --> 01:05:03,493
+un fondo sovrano nazionale decentralizzato.
+
+938
+01:05:04,780 --> 01:05:09,037
+Pensate, un fondo sovrano nazionale decentralizzato.
+
+939
+01:05:09,150 --> 01:05:11,053
+Poi dicono che gli economisti non hanno fantasia.
+
+940
+01:05:12,830 --> 01:05:16,734
+Un fondo sovrano decentralizzato che ha un seed capital a
+
+941
+01:05:17,234 --> 01:05:20,883
+debito. Il seed capital è il
+
+942
+01:05:21,383 --> 01:05:24,625
+capitale di avvio. Però fate un
+
+943
+01:05:25,125 --> 01:05:28,317
+attimo mente locale. Questa proposta in qualche modo non
+
+944
+01:05:28,817 --> 01:05:32,628
+vi ricorda quella dei cocomeri? Italiani di AVS.
+
+945
+01:05:34,310 --> 01:05:38,111
+Loro volevano, vogliono aumentare il debito pubblico del 15%,
+
+946
+01:05:38,758 --> 01:05:41,412
+col ricavato comprano azioni internazionali.
+
+947
+01:05:42,587 --> 01:05:46,363
+Cioè, mi pare che ci sia una sorta di idem sentire, a parte il
+
+948
+01:05:46,411 --> 01:05:50,650
+fatto che la proposta di Bruegel è attuarialmente neutrale.
+
+949
+01:05:51,247 --> 01:05:55,162
+Forse però ci deve essere una qualche radice accademica
+
+950
+01:05:55,662 --> 01:05:59,927
+comune tra le due proposte. Naturalmente però ci
+
+951
+01:06:00,427 --> 01:06:04,166
+sono molte incognite, perché emettere debito aggiuntivo per ben
+
+952
+01:06:04,278 --> 01:06:07,891
+il 25% del PIL comporta un aumento
+
+953
+01:06:08,391 --> 01:06:11,921
+immediato della spesa per interessi, anche se
+
+954
+01:06:12,421 --> 01:06:16,561
+i mercati non dovessero aumentare
+
+955
+01:06:17,061 --> 01:06:20,800
+il premio al rischio per il maggior debito innalzando il rendimento
+
+956
+01:06:21,300 --> 01:06:25,006
+richiesto. Allora, con un complesso algoritmo,
+
+957
+01:06:26,070 --> 01:06:29,654
+rendimenti medi al 4%, la maggior
+
+958
+01:06:30,154 --> 01:06:33,295
+spesa annua per interessi, se io emetto 25% di
+
+959
+01:06:33,795 --> 01:06:36,904
+debito del PIL, aumenta dell'1%.
+
+960
+01:06:38,565 --> 01:06:42,179
+E non sono bruscolini, no, perché l'Italia oggi paga
+
+961
+01:06:42,824 --> 01:06:47,436
+per servire il debito, non il popolo ma il debito, il 4%
+
+962
+01:06:47,936 --> 01:06:51,310
+del PIL. Passerebbe al 5%. Quindi,
+
+963
+01:06:52,001 --> 01:06:55,405
+anche ammesso e non concesso che i mercati si comprino
+
+964
+01:06:55,453 --> 01:06:59,290
+lo swap tra aumento immediato di
+
+965
+01:06:59,790 --> 01:07:03,256
+debito pubblico e riduzione delle passività pensionistiche future,
+
+966
+01:07:03,867 --> 01:07:07,271
+gli autori di Bruegel raccomandano questa riforma solo
+
+967
+01:07:07,771 --> 01:07:11,895
+ai paesi che hanno spazio fiscale. Grazie Graziella!
+
+968
+01:07:13,019 --> 01:07:17,030
+Però è interessante la loro valutazione della situazione
+
+969
+01:07:17,530 --> 01:07:21,118
+di due grandi debitori sovrani: Grecia e Italia. Sono due
+
+970
+01:07:21,198 --> 01:07:24,885
+paesi che hanno un avanzo primario che
+
+971
+01:07:25,385 --> 01:07:29,133
+secondo Bruegel potrebbe essere utilizzato per alimentare i
+
+972
+01:07:29,633 --> 01:07:33,173
+conti individuali a capitalizzazione, e il che è un'ottima
+
+973
+01:07:33,673 --> 01:07:37,598
+idea visto che l'avanzo primario sottrae crescita,
+
+974
+01:07:37,646 --> 01:07:41,671
+ma funzionerebbe solo se
+
+975
+01:07:42,120 --> 01:07:46,918
+non ci servisse più avere un avanzo primario, cioè se
+
+976
+01:07:47,418 --> 01:07:50,464
+avessimo un effetto palla di neve positivo, cioè se la
+
+977
+01:07:50,964 --> 01:07:54,283
+crescita del PIL fosse superiore al costo medio del debito.
+
+978
+01:07:55,374 --> 01:07:59,210
+Altrimenti sarebbero enormi guai fumarsi
+
+979
+01:07:59,226 --> 01:08:02,627
+l'avanzo primario con uno snowball avverso.
+
+980
+01:08:04,746 --> 01:08:08,436
+Perché come cantava la banda di Arbore, sì, la vita è tutto un
+
+981
+01:08:08,936 --> 01:08:11,533
+quiz, in realtà io canterei, no, la vita è tutto un trade-off.
+
+982
+01:08:13,171 --> 01:08:16,302
+Perché spendiamo l'avanzo primario
+
+983
+01:08:16,802 --> 01:08:20,476
+per creare conti di investimento individuale, cioè il futuro,
+
+984
+01:08:21,214 --> 01:08:24,538
+o per ridurre le aliquote fiscali, cioè il presente?
+
+985
+01:08:24,650 --> 01:08:27,941
+Queste sono tutte decisioni del
+
+986
+01:08:28,441 --> 01:08:31,281
+decisore pubblico, ma ribadisco,
+
+987
+01:08:31,955 --> 01:08:35,295
+per arrivare a compiere questa scelta tra il
+
+988
+01:08:35,327 --> 01:08:38,710
+presente e il futuro, perché è tutta una filosofia, un trade-off
+
+989
+01:08:39,210 --> 01:08:43,027
+tra decisioni odierne e decisioni future, no? Anche consumo e risparmio lo
+
+990
+01:08:43,527 --> 01:08:47,049
+sono. Dobbiamo preliminarmente
+
+991
+01:08:47,097 --> 01:08:51,132
+trovarci in una situazione in cui abbiamo uno snowball
+
+992
+01:08:51,632 --> 01:08:55,591
+positivo, cioè il costo medio del debito è inferiore
+
+993
+01:08:56,091 --> 01:08:59,589
+alla crescita nominale del PIL, altrimenti niente chiave della
+
+994
+01:08:59,621 --> 01:09:03,295
+cassaforte. Poi, tra le altre cose,
+
+995
+01:09:04,066 --> 01:09:06,683
+che sono presenti nel paper, si dice: beh,
+
+996
+01:09:07,438 --> 01:09:10,810
+tendenzialmente dovrebbe andare bene
+
+997
+01:09:11,310 --> 01:09:14,792
+perché i rendimenti dei mercati dei capitali,
+
+998
+01:09:14,904 --> 01:09:17,361
+segnatamente i mercati azionari aggiungerei io,
+
+999
+01:09:18,116 --> 01:09:21,375
+tendono a superare i rendimenti del debito pubblico.
+
+1000
+01:09:22,306 --> 01:09:25,453
+Ebbene, è vero, è quello che abbiamo visto da decenni
+
+1001
+01:09:25,953 --> 01:09:29,452
+a questa parte, però almeno negli Stati Uniti In
+
+1002
+01:09:29,952 --> 01:09:32,696
+Italia è un po' diverso storicamente,
+
+1003
+01:09:33,691 --> 01:09:37,866
+però non bisogna scordare che il lungo periodo è fatto di tanti
+
+1004
+01:09:38,026 --> 01:09:42,362
+brevi e medi periodi durante i quali le magnifiche
+
+1005
+01:09:42,862 --> 01:09:46,488
+sorti e progressive dei mercati azionari possono eclissarsi
+
+1006
+01:09:46,988 --> 01:09:49,876
+spesso in modo cruento. Cioè,
+
+1007
+01:09:51,048 --> 01:09:55,367
+ogni pilastro a capitalizzazione sposta sul
+
+1008
+01:09:55,867 --> 01:09:59,702
+futuro pensionato il rischio di investimento. Di questo
+
+1009
+01:10:00,202 --> 01:10:03,684
+bisogna essere consapevoli. Poi naturalmente,
+
+1010
+01:10:04,198 --> 01:10:08,212
+se non vi va bene una cosa di questo tipo, l'alternativa è
+
+1011
+01:10:08,325 --> 01:10:13,077
+uno status quo fatto di aumenti di età pensionabile e di contribuzione
+
+1012
+01:10:13,591 --> 01:10:17,043
+che producono malgrado ciò assegni pensionistici
+
+1013
+01:10:17,605 --> 01:10:22,105
+sempre più gracili. Oppure L'altra alternativa
+
+1014
+01:10:22,605 --> 01:10:25,980
+è il default dello Stato. Il default dello Stato, come tutti
+
+1015
+01:10:26,480 --> 01:10:29,920
+i reset, risolverebbe i problemi e porrebbe le basi
+
+1016
+01:10:30,405 --> 01:10:33,638
+per ripartire da zero sulle macerie con un sistema a
+
+1017
+01:10:34,138 --> 01:10:37,728
+capitalizzazione pura. Però, lo dico a beneficio di qualche fesso,
+
+1018
+01:10:37,857 --> 01:10:41,304
+io non sto auspicando che ci sia un default dello Stato per
+
+1019
+01:10:41,804 --> 01:10:44,839
+poter resettare tutto, eh. Però,
+
+1020
+01:10:45,723 --> 01:10:49,514
+prima di chiudere, fatemi fare l'avvocato del diavolo. Ipotizziamo che
+
+1021
+01:10:50,014 --> 01:10:53,592
+un paese decida di aderire a questa levata di ingegno
+
+1022
+01:10:54,092 --> 01:10:55,888
+di Bruegel e che sia un grande paese,
+
+1023
+01:10:57,204 --> 01:11:00,929
+grande dal punto di vista delle dimensioni, dove mette
+
+1024
+01:11:01,620 --> 01:11:04,429
+tutti i soldi raccolti col debito?
+
+1025
+01:11:05,634 --> 01:11:09,760
+Forse in ETF azionari globali? Per me sarebbe
+
+1026
+01:11:10,260 --> 01:11:14,384
+una cosa ovvia, però qui sentiremmo
+
+1027
+01:11:14,884 --> 01:11:19,158
+subito levarsi le voci dei patrioti che direbbero: ma no, Non possiamo usare
+
+1028
+01:11:20,028 --> 01:11:23,331
+il nostro debito, che noi dovremo ripagare con
+
+1029
+01:11:23,831 --> 01:11:27,699
+il sudore della nostra fronte, per comprare azioni di
+
+1030
+01:11:28,199 --> 01:11:31,162
+aziende del resto del mondo. C'è uno spillover.
+
+1031
+01:11:33,100 --> 01:11:35,904
+Meglio sarebbe, direbbero i nostri patrioti,
+
+1032
+01:11:35,921 --> 01:11:40,136
+mettere quei soldi nella nostra leggendaria economia reale,
+
+1033
+01:11:41,580 --> 01:11:44,713
+ad esempio darli ai piccoli e medi imprenditori che si
+
+1034
+01:11:45,213 --> 01:11:48,521
+ostinano a non volersi quotare. Prendete questi soldi,
+
+1035
+01:11:48,633 --> 01:11:52,007
+ce li ridarete sotto forma di dividendi
+
+1036
+01:11:52,329 --> 01:11:53,742
+quando avrete avuto successo.
+
+1037
+01:11:55,896 --> 01:11:59,852
+Già io leggo e sento i proclami dei nostri politici:
+
+1038
+01:12:00,418 --> 01:12:03,970
+facciamo politica industriale. Voi dovete sapere che in Italia
+
+1039
+01:12:04,470 --> 01:12:07,869
+politica industriale è sinonimo di
+
+1040
+01:12:08,129 --> 01:12:11,794
+accanimento terapeutico. Dove si tengono
+
+1041
+01:12:12,294 --> 01:12:15,203
+in vita aziende morte o in stato vegetativo,
+
+1042
+01:12:16,157 --> 01:12:19,696
+e lo si chiama capitale paziente. Del resto, cosa c'è di
+
+1043
+01:12:20,196 --> 01:12:22,407
+più paziente di un'azienda o di un settore morti?
+
+1044
+01:12:24,760 --> 01:12:28,632
+Quindi vabbè, ve l'ho fatta breve, anche se poi vi sembrerà che
+
+1045
+01:12:28,763 --> 01:12:32,821
+non è stata così breve. Questa è una proposta suggestiva
+
+1046
+01:12:33,321 --> 01:12:38,121
+da veri economisti, però io temo che il mondo reale resti cocciutamente
+
+1047
+01:12:38,621 --> 01:12:42,385
+assai meno razionale della teoria economica. Però resta il
+
+1048
+01:12:42,885 --> 01:12:47,542
+punto: che fare dei sistemi pensionistici
+
+1049
+01:12:47,719 --> 01:12:51,612
+a ripartizione quando hai una crisi fiscale
+
+1050
+01:12:52,112 --> 01:12:55,213
+e demografica conclamata? E io temo di
+
+1051
+01:12:55,713 --> 01:12:58,751
+conoscere la risposta: aspetti il big trauma.
+
+1052
+01:13:01,026 --> 01:13:04,967
+Il che vuol dire che questa proposta di Bruegel, che è l'immacolata
+
+1053
+01:13:05,467 --> 01:13:09,065
+transizione da una previdenza a ripartizione a
+
+1054
+01:13:09,565 --> 01:13:14,387
+una capitalizzazione è destinata a restare serenamente
+
+1055
+01:13:14,435 --> 01:13:17,868
+chiusa nei cassetti della teoria.
+
+1056
+01:13:19,939 --> 01:13:23,693
+Ora, rotta sulle acque territoriali di Cialtronia,
+
+1057
+01:13:23,968 --> 01:13:29,313
+perché è stato ufficializzato che
+
+1058
+01:13:30,140 --> 01:13:34,356
+una cosa che era parte del programma elettorale di Fratelli d'Italia nel 2022
+
+1059
+01:13:34,856 --> 01:13:37,151
+è la detraibilità della mancia de nonno.
+
+1060
+01:13:39,041 --> 01:13:42,749
+Perché c'è, per quanto riguarda
+
+1061
+01:13:43,249 --> 01:13:47,148
+il fondo nuovi nati, una proposta di estensione
+
+1062
+01:13:47,648 --> 01:13:51,482
+che proviene proprio da Fratelli d'Italia, che tocca la questione
+
+1063
+01:13:51,982 --> 01:13:55,496
+dei fratelli, che era stata sollevata dall'INPS in
+
+1064
+01:13:55,996 --> 01:13:59,380
+sede di audizione. Potranno entrare nel fondo valore
+
+1065
+01:13:59,880 --> 01:14:04,405
+nuovi nati tutti i minorenni nati prima del 2027
+
+1066
+01:14:05,127 --> 01:14:08,941
+non avranno i 100 euro annui da parte dello Stato,
+
+1067
+01:14:09,053 --> 01:14:13,589
+ma avranno la detrazione sui versamenti dei familiari.
+
+1068
+01:14:14,679 --> 01:14:19,472
+Ora ribadisco quello che ho detto nei giorni scorsi: bisogna
+
+1069
+01:14:19,972 --> 01:14:23,527
+capire come verrà perimetrato il concetto di familiari,
+
+1070
+01:14:23,559 --> 01:14:27,133
+perché se uno si trova in una famiglia particolarmente numerosa,
+
+1071
+01:14:27,759 --> 01:14:31,653
+voi capite che noi rischiamo, a botte di detrazioni
+
+1072
+01:14:31,734 --> 01:14:35,531
+d'imposta del 19%
+
+1073
+01:14:35,980 --> 01:14:39,986
+sui 1000 euro che sono versabili, ci troveremmo una
+
+1074
+01:14:40,486 --> 01:14:45,001
+discreta voragine. Però, al di là di queste mie ubbie da contafagioli,
+
+1075
+01:14:45,033 --> 01:14:48,478
+questa è una proposta che di
+
+1076
+01:14:48,978 --> 01:14:52,195
+fatto invera quella che era la tesi
+
+1077
+01:14:52,324 --> 01:14:56,201
+del manifesto elettorale di Fratelli d'Italia del 2022: la
+
+1078
+01:14:56,249 --> 01:14:59,422
+detassazione della mancia de nonno.
+
+1079
+01:14:59,550 --> 01:15:03,094
+E quindi vedete che siamo arrivati
+
+1080
+01:15:04,159 --> 01:15:08,174
+a una situazione dove alla fine qualcosa del programma
+
+1081
+01:15:08,514 --> 01:15:13,361
+è stato rispettato. Poi fatemi
+
+1082
+01:15:13,861 --> 01:15:17,692
+dire, dunque, in Italia abbiamo toccato l'inflazione,
+
+1083
+01:15:18,625 --> 01:15:22,791
+un'inflazione al 5,5%. Siamo primatisti
+
+1084
+01:15:22,887 --> 01:15:26,579
+europei, 5,5% l'indice nazionale
+
+1085
+01:15:27,079 --> 01:15:31,022
+per l'intera collettività, l'indice e 5,6
+
+1086
+01:15:31,038 --> 01:15:34,804
+tendenziale per l'IPCA, l'Indice dei Prezzi al Consumo
+
+1087
+01:15:34,900 --> 01:15:39,258
+Armonizzati. Purtroppo abbiamo questo triste primato
+
+1088
+01:15:39,386 --> 01:15:43,136
+europeo. Che fare? Io mi sono guardato le
+
+1089
+01:15:43,636 --> 01:15:47,157
+variazioni congiunturali, cioè mensili, cioè gli
+
+1090
+01:15:47,657 --> 01:15:51,756
+incrementi di prezzo segnati dai singoli mesi,
+
+1091
+01:15:52,605 --> 01:15:56,194
+e ho una proposta gratuita, non richiesta, per la
+
+1092
+01:15:56,694 --> 01:16:00,819
+quale non chiedo neanche i credits al ministro Adolfo Urso,
+
+1093
+01:16:00,851 --> 01:16:04,563
+titolare del MIMIT, ma soprattutto il genio che ha creato
+
+1094
+01:16:05,063 --> 01:16:08,693
+il calmiere al carrello della spesa a inizio legislatura.
+
+1095
+01:16:08,821 --> 01:16:12,180
+Allora, ministro Urso, mi ascolti attentamente o se lo
+
+1096
+01:16:12,680 --> 01:16:15,361
+faccia spiegare da qualche suo prestigioso collaboratore.
+
+1097
+01:16:16,438 --> 01:16:20,455
+Secondo l'indice IPCA, a marzo di
+
+1098
+01:16:20,955 --> 01:16:24,342
+quest'anno Noi abbiamo
+
+1099
+01:16:24,842 --> 01:16:28,787
+avuto l'indice cresciuto
+
+1100
+01:16:29,695 --> 01:16:33,496
+in un mese dell'1,7% e
+
+1101
+01:16:33,996 --> 01:16:38,006
+ad aprile dell'1,6%. Sono aumenti mensili
+
+1102
+01:16:38,167 --> 01:16:42,532
+monstre che con elevata probabilità
+
+1103
+01:16:42,613 --> 01:16:46,736
+non si ripeteranno. Speriamo, perché se dovessero ripetersi
+
+1104
+01:16:46,978 --> 01:16:50,194
+vorrebbe dire che siamo in una perturbazione inflazionistica
+
+1105
+01:16:50,694 --> 01:16:53,958
+molto grave. Non si ripeteranno. A marzo e ad aprile
+
+1106
+01:16:54,458 --> 01:16:57,451
+del 2027. Cosa vuol dire? 1,7,
+
+1107
+01:16:57,579 --> 01:17:01,169
+1,6, abbiamo un 3,3 che
+
+1108
+01:17:01,810 --> 01:17:05,735
+se l'indice crescesse 0 noi segheremmo il 3,3
+
+1109
+01:17:05,976 --> 01:17:09,709
+tendenziale di inflazione nel giro di 2 mesi la prossima primavera.
+
+1110
+01:17:10,638 --> 01:17:14,116
+Allora, Ministro Urso, è il suo momento.
+
+1111
+01:17:14,708 --> 01:17:18,586
+Proponga un nuovo carrello calmierato
+
+1112
+01:17:18,714 --> 01:17:22,689
+della spesa in vigore al
+
+1113
+01:17:23,189 --> 01:17:27,249
+mese di marzo. Se saremo fortunati,
+
+1114
+01:17:28,071 --> 01:17:30,402
+il tendenziale crollerà a marzo,
+
+1115
+01:17:31,795 --> 01:17:35,586
+e se saremo ancora più fortunati, crollerà anche ad aprile. Nel giro
+
+1116
+01:17:36,086 --> 01:17:40,521
+di 2 mesi avremo segato 3,3 punti percentuali all'inflazione
+
+1117
+01:17:41,021 --> 01:17:44,565
+tendenziale, e lei, Ministro Urso, entrerà nella
+
+1118
+01:17:45,065 --> 01:17:48,774
+leggenda. Ci pensi? Perché servirebbe
+
+1119
+01:17:48,952 --> 01:17:52,858
+anche alla sua, al suo standing all'interno del governo,
+
+1120
+01:17:52,890 --> 01:17:56,763
+che mi risulta essere abbastanza ammaccato, o almeno
+
+1121
+01:17:56,779 --> 01:17:59,797
+a giudicare dalle malelingue.
+
+1122
+01:18:03,345 --> 01:18:07,104
+Poi un altro punto che mi è piaciuto molto: il nostro
+
+1123
+01:18:07,153 --> 01:18:11,038
+Marco Pangloss Fortis ha colpito ancora. Il nostro
+
+1124
+01:18:11,538 --> 01:18:15,834
+divoratore di ciliegie ha scritto in settimana un editoriale
+
+1125
+01:18:18,061 --> 01:18:21,531
+dove ha detto praticamente: una parte sempre più rilevante
+
+1126
+01:18:22,031 --> 01:18:25,524
+del debito pubblico italiano è detenuta direttamente da famiglie
+
+1127
+01:18:26,024 --> 01:18:30,746
+e imprese nazionali, nella misura del 19,8%
+
+1128
+01:18:31,246 --> 01:18:35,459
+di debito PIL a fine 2025. Sono 449
+
+1129
+01:18:35,750 --> 01:18:39,945
+miliardi di euro. La vecchia tesi di Pangloss
+
+1130
+01:18:40,445 --> 01:18:44,209
+Fortis era: eh, ma il nostro debito è male valutato
+
+1131
+01:18:44,709 --> 01:18:47,272
+dalle agenzie di rating e dai mercati perché in mano alle famiglie.
+
+1132
+01:18:48,356 --> 01:18:51,551
+Ora, sono 15 anni che io faccio presente a Fortis,
+
+1133
+01:18:51,680 --> 01:18:55,182
+indirettamente, perché lui mi ignora.
+
+1134
+01:18:55,376 --> 01:18:58,977
+Le uniche volte in cui ha risposto mi ha criticato senza fondamento,
+
+1135
+01:18:59,009 --> 01:19:03,003
+diciamo, una volta sul Foglio, se ricordo bene. Se diciamo
+
+1136
+01:19:03,503 --> 01:19:06,802
+che il debito italiano è sostenibile perché in mano alle famiglie, vuol dire che
+
+1137
+01:19:07,302 --> 01:19:11,228
+quel debito in mano alle famiglie è ristrutturabile. E non altro.
+
+1138
+01:19:12,705 --> 01:19:17,792
+Però qual è il punto? Scrive Fortis: questa
+
+1139
+01:19:17,840 --> 01:19:21,948
+quota di debito in mano alle famiglie è una importante
+
+1140
+01:19:22,448 --> 01:19:26,104
+e crescente fonte di finanziamento del debito italiano
+
+1141
+01:19:26,666 --> 01:19:31,159
+che non proviene dal PIL, bensì è alimentata
+
+1142
+01:19:31,659 --> 01:19:35,251
+direttamente dal patrimonio finanziario
+
+1143
+01:19:35,751 --> 01:19:39,431
+nazionale. Ora, Il risparmio
+
+1144
+01:19:40,512 --> 01:19:43,512
+nazionale non proviene dal PIL?
+
+1145
+01:19:44,141 --> 01:19:48,004
+Da dove proviene il risparmio nazionale? Dal patrimonio finanziario
+
+1146
+01:19:48,504 --> 01:19:52,472
+nazionale? Da dove deriva il patrimonio finanziario nazionale
+
+1147
+01:19:52,504 --> 01:19:55,937
+se non dal risparmio nazionale, e quindi dal PIL?
+
+1148
+01:19:56,961 --> 01:19:58,862
+E questo Nobel che tarda,
+
+1149
+01:19:58,895 --> 01:20:02,901
+probabilmente È
+
+1150
+01:20:03,401 --> 01:20:07,449
+materia oscura. Il risparmio italiano deriva
+
+1151
+01:20:07,949 --> 01:20:10,791
+dalla materia oscura dell'universo.
+
+1152
+01:20:11,016 --> 01:20:15,386
+Noi ne abbiamo una dotazione lievemente superiore.
+
+1153
+01:20:17,610 --> 01:20:21,846
+Voi capite che è un autentico scandalo che questo Nobel continui
+
+1154
+01:20:22,025 --> 01:20:26,659
+a tardare. Poi chiudo con,
+
+1155
+01:20:27,516 --> 01:20:30,928
+beh, con la nostra segretaria
+
+1156
+01:20:31,008 --> 01:20:34,558
+preferita di partito, Elena Ethel
+
+1157
+01:20:34,623 --> 01:20:37,884
+Schlein, detta Elli. Si può parlare,
+
+1158
+01:20:38,077 --> 01:20:41,659
+si potrebbe essere tentati di parlare di salvinizzazione di Schlein,
+
+1159
+01:20:41,691 --> 01:20:45,338
+nel senso che di portare poca fortuna, no? Perché voi sapete che
+
+1160
+01:20:45,386 --> 01:20:49,402
+Schlein era assolutamente una gruppi di
+
+1161
+01:20:49,563 --> 01:20:53,193
+Pedro Sánchez. La realtà è che non
+
+1162
+01:20:53,693 --> 01:20:56,870
+è solo un problema di sfiga che poi la sfiga
+
+1163
+01:20:57,370 --> 01:21:01,476
+deriva dalla scarsa comprensione degli eventi sul campo.
+
+1164
+01:21:02,005 --> 01:21:05,311
+La sconfitta di Sanchez ha le sue
+
+1165
+01:21:05,811 --> 01:21:09,516
+radici non nel collasso del PSOE, che ha retto,
+
+1166
+01:21:10,270 --> 01:21:13,848
+ma nel collasso del Frente Amplio.
+
+1167
+01:21:14,924 --> 01:21:18,855
+Che vi dice questa parola? La nostra accozzaglia
+
+1168
+01:21:19,355 --> 01:21:24,104
+larga vorrebbe replicare il Frente amplio.
+
+1169
+01:21:24,217 --> 01:21:28,642
+Podemos si è estinta, tutti gli altri sono stati segati pesantemente.
+
+1170
+01:21:31,526 --> 01:21:34,231
+Quindi attenzione,
+
+1171
+01:21:34,987 --> 01:21:39,206
+non è questione di portare sfiga, è questione di non riuscire
+
+1172
+01:21:39,271 --> 01:21:43,122
+a fare uno straccio di analisi politica, oltre che essere
+
+1173
+01:21:43,622 --> 01:21:47,477
+questione di soffrire di un incoercibile
+
+1174
+01:21:47,557 --> 01:21:50,925
+provincialismo. Questo sia a sinistra
+
+1175
+01:21:51,329 --> 01:21:54,715
+che a destra. Ma c'è un'altra
+
+1176
+01:21:55,215 --> 01:21:58,019
+cosa con la quale vorrei chiudere la puntata di oggi.
+
+1177
+01:21:59,289 --> 01:22:03,186
+Io vorrei farvi notare, mentre ci sono questi eventi di
+
+1178
+01:22:03,686 --> 01:22:07,482
+presentazione del libro di Massimo D'Alema, no,
+
+1179
+01:22:07,498 --> 01:22:11,269
+che è un grande sponsor di Giuseppe Conte assieme
+
+1180
+01:22:11,769 --> 01:22:15,122
+al prestigioso intellettuale di studi thailandesi Goffredo
+
+1181
+01:22:15,202 --> 01:22:18,694
+Bettini, D'Alema ha scritto questo libro,
+
+1182
+01:22:19,625 --> 01:22:23,061
+Eravamo comunisti, me lo sono procurato, prima o poi riuscirò
+
+1183
+01:22:23,077 --> 01:22:26,674
+anche a leggerlo, è sul Kindle che lì aspetta, diciamo che io abbia
+
+1184
+01:22:27,174 --> 01:22:30,496
+tempo e voglia. Non è il primo libro di D'Alema che leggo,
+
+1185
+01:22:30,528 --> 01:22:34,670
+ve lo confesso, perché sono una persona intimamente perversa,
+
+1186
+01:22:34,863 --> 01:22:38,893
+però io vorrei fare notare soprattutto agli
+
+1187
+01:22:39,393 --> 01:22:42,749
+elettori del Partito Democratico che la testarda
+
+1188
+01:22:43,249 --> 01:22:48,168
+unitarietà di Schlein sinora ha prodotto la stagnazione
+
+1189
+01:22:49,004 --> 01:22:52,192
+del Partito Democratico sotto il 20%
+
+1190
+01:22:52,626 --> 01:22:57,022
+nei sondaggi, mentre il Movimento 5 Stelle si sta rivitalizzando.
+
+1191
+01:22:57,134 --> 01:23:00,621
+Gli ultimi sondaggi lo davano in aumento di un punto percentuale, al netto
+
+1192
+01:23:01,030 --> 01:23:03,205
+degli immancabili errori statistici.
+
+1193
+01:23:05,090 --> 01:23:09,576
+Conte ha Bettini e D'Alema come sponsor, il che basterebbe a squalificarlo
+
+1194
+01:23:10,750 --> 01:23:13,923
+se il PD non avesse la leader che si
+
+1195
+01:23:14,423 --> 01:23:19,045
+ritrova e che porta acqua con le orecchie alla
+
+1196
+01:23:19,126 --> 01:23:22,099
+candidatura a premier di Giuseppe Conte.
+
+1197
+01:23:24,106 --> 01:23:27,579
+Abbiamo finito, vi ringrazio per l'ascolto e
+
+1198
+01:23:27,660 --> 01:23:28,548
+per l'attenzione.
+
+1199
+01:23:29,356 --> 01:23:32,054
+Phastidio.net/contacto,
+
+1200
+01:23:32,410 --> 01:23:36,177
+Phastidio.net/donazioni, e vi ricordo
+
+1201
+01:23:36,274 --> 01:23:39,858
+il Phastidio Substack dove potete ascoltare,
+
+1202
+01:23:40,131 --> 01:23:44,781
+se siete abbonati, il Phastidio Podcast senza
+
+1203
+01:23:45,101 --> 01:23:48,581
+le provvidenziali interruzioni pubblicitarie
+
+1204
+01:23:48,805 --> 01:23:52,365
+e potete leggere i post di Fastidio senza pubblicità.
+
+1205
+01:23:52,878 --> 01:23:56,935
+Noi ci risentiamo al fato piacendo sabato prossimo.
+
+1206
+01:23:57,128 --> 01:23:58,539
+Buona vita se potete!
